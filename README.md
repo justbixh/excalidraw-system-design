@@ -32,7 +32,7 @@ It works on excalidraw.com, in the desktop app, and in the Excalidraw plugins fo
 
 Technology icons show what the product does and carry its name. They are not official logos.
 
-The diagram above is in [`docs/example.excalidraw`](docs/example.excalidraw). Open it to see how the icons fit together.
+The diagram above is in [`docs/preview.excalidraw`](docs/preview.excalidraw). Open it to see how the icons fit together.
 
 ## Editing and adding icons
 
