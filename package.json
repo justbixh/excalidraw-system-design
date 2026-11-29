@@ -1,0 +1,16 @@
+{
+  "name": "draw-the-system",
+  "version": "1.0.0",
+  "description": "Hand-drawn system design icons for Excalidraw",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/generate.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "npm run validate"
+  }
+}
