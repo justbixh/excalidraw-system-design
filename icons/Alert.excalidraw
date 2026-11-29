@@ -1,0 +1,186 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "FJoHYBlxb9hu60QRoI31",
+      "type": "line",
+      "x": 50,
+      "y": 10,
+      "width": 80,
+      "height": 68,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "9_2Qk_2vVqRpFoej48Qi"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 172819376,
+      "version": 1,
+      "versionNonce": 445410640,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1795996800000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          24,
+          30
+        ],
+        [
+          26,
+          52
+        ],
+        [
+          40,
+          68
+        ],
+        [
+          -40,
+          68
+        ],
+        [
+          -26,
+          52
+        ],
+        [
+          -24,
+          30
+        ],
+        [
+          -16,
+          8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true
+    },
+    {
+      "id": "cR_PeQPxzSS6j9rhVnao",
+      "type": "ellipse",
+      "x": 46,
+      "y": 2,
+      "width": 8,
+      "height": 8,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "9_2Qk_2vVqRpFoej48Qi"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 948955068,
+      "version": 1,
+      "versionNonce": 253265501,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1795996800000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "r9ApCaV5BUKXgKsmWYzR",
+      "type": "ellipse",
+      "x": 42,
+      "y": 78,
+      "width": 16,
+      "height": 16,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "9_2Qk_2vVqRpFoej48Qi"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1474827396,
+      "version": 1,
+      "versionNonce": 692493666,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1795996800000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "_Epf1qnA1kcooB3WBKPs",
+      "type": "text",
+      "x": 22.5,
+      "y": 104,
+      "width": 55,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "9_2Qk_2vVqRpFoej48Qi"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 2116366315,
+      "version": 1,
+      "versionNonce": 1601422294,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1795996800000,
+      "link": null,
+      "locked": false,
+      "text": "Alert",
+      "originalText": "Alert",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

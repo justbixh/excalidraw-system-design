@@ -10,6 +10,8 @@
   },
   "scripts": {
     "build": "node scripts/generate.mjs",
+    "watch": "node --watch-path=scripts --watch-path=icons scripts/generate.mjs",
+    "eject": "node scripts/generate.mjs --eject",
     "validate": "node scripts/validate.mjs",
     "test": "npm run validate"
   }

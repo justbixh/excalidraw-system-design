@@ -4,6 +4,8 @@ Every icon is defined in [`scripts/generate.mjs`](scripts/generate.mjs). The out
 
 ## Adding or changing an icon
 
+There are two ways to do this: in code (this section) or by hand in Excalidraw (next section). Every icon currently has a hand-editable file in `icons/`, and that file takes priority. To change an existing icon in code, delete its file in `icons/` first.
+
 1. In `scripts/generate.mjs`, write a drawing function (or reuse an existing one) and add a `[category, name, drawing]` row to the `ICONS` list:
 
    ```js
@@ -27,6 +29,25 @@ Every icon is defined in [`scripts/generate.mjs`](scripts/generate.mjs). The out
 3. Run `npm run validate`.
 4. Import the file into Excalidraw and check how the icon looks.
 5. Commit both the script change and the regenerated file.
+
+## Editing icons by hand in Excalidraw
+
+You can also draw or adjust an icon visually instead of in code. A file `icons/<Name>.excalidraw` replaces the generated icon with that name, or adds a new icon if no icon has that name. Hand-drawn files always win over the generated drawing.
+
+Every icon already has a file in `icons/`. While a file exists, it is what goes into the library, so changing that icon's drawing in `scripts/generate.mjs` has no effect until you delete the file.
+
+1. Open `icons/<Name>.excalidraw` and edit it. In VS Code or Obsidian, the Excalidraw plugin opens the file directly and saves back to it. In the Mac app or on excalidraw.com, use **Menu → Open**, then **Save to…** over the same file. The file should contain only that one icon.
+   For a brand-new icon, draw it on an empty canvas and save it as `icons/<Name>.excalidraw`.
+   If you deleted a file, `npm run eject -- <Name>` writes the generated version back. `npm run eject -- --all` restores any missing files. Neither one overwrites a file that already exists.
+2. Run `npm run build`, or keep `npm run watch` running so the library rebuilds every time you save.
+3. Run `npm run validate`, then import the library again. Excalidraw keeps its own copy, so remove the old items from the Library panel first.
+
+Notes:
+- `/` can't be used in a file name. Use `-` instead: `Pub-Sub.excalidraw` overrides "Pub/Sub". Matching ignores case and punctuation.
+- You don't need to group the drawing. The build groups it so it drags as one unit.
+- Keep the label in your drawing. Hand-drawn icons don't get one added.
+- Use basic shapes and text only, with strokes no thinner than 2. Images and frames fail validation.
+- Delete the file to go back to the drawing in `scripts/generate.mjs`.
 
 ## Validation
 

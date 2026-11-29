@@ -39,7 +39,7 @@ This works on excalidraw.com and in apps that use Excalidraw's library format, s
 
 ## Contributing
 
-Icons are generated from [`scripts/generate.mjs`](scripts/generate.mjs). To add or change one, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Icons are generated from [`scripts/generate.mjs`](scripts/generate.mjs), and you can also edit or draw them by hand in Excalidraw (`icons/<Name>.excalidraw`). To add or change one, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

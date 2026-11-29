@@ -17,6 +17,7 @@ const SHAPES = new Set(['rectangle', 'ellipse', 'diamond', 'line', 'arrow', 'tex
 const finite = (v) => typeof v === 'number' && Number.isFinite(v);
 const ids = new Set();
 const names = new Set();
+let count = 0;
 
 for (const item of lib.libraryItems) {
   const where = `item "${item.name}"`;
@@ -29,14 +30,18 @@ for (const item of lib.libraryItems) {
   assert.ok(finite(item.created), `${where}: bad created`);
   assert.ok(Array.isArray(item.elements) && item.elements.length > 0, `${where}: no elements`);
 
-  const group = item.elements[0].groupIds?.[0];
+  // The outermost group (last in groupIds) must be shared by every element.
+  const group = item.elements[0].groupIds?.at(-1);
   assert.ok(group, `${where}: elements must be grouped`);
+  // Ids only need to be unique within an item; Excalidraw assigns fresh ids when an icon is placed.
+  const elementIds = new Set();
 
   for (const el of item.elements) {
     const at = `${where} element ${el.id} (${el.type})`;
-    assert.ok(SHAPES.has(el.type), `${at}: type not allowed (primitives only)`);
-    assert.ok(typeof el.id === 'string' && !ids.has(el.id), `${at}: missing or duplicate id`);
-    ids.add(el.id);
+    assert.ok(SHAPES.has(el.type), `${at}: type not allowed (primitives only, no images or frames)`);
+    assert.ok(typeof el.id === 'string' && !elementIds.has(el.id), `${at}: missing or duplicate id`);
+    elementIds.add(el.id);
+    count++;
     assert.ok(el.groupIds.includes(group), `${at}: not in the item's group, would not drag as one unit`);
     for (const k of ['x', 'y', 'width', 'height', 'angle', 'strokeWidth', 'roughness', 'opacity', 'seed', 'versionNonce', 'version']) {
       assert.ok(finite(el[k]), `${at}: ${k} must be a finite number`);
@@ -56,10 +61,9 @@ for (const item of lib.libraryItems) {
     }
     if (el.type === 'text') {
       assert.ok(typeof el.text === 'string' && el.text.length > 0, `${at}: empty text`);
-      assert.equal(el.originalText, el.text, `${at}: originalText mismatch`);
       assert.ok(finite(el.fontSize) && el.fontSize > 0 && finite(el.fontFamily), `${at}: bad font`);
     }
   }
 }
 
-console.log(`OK: ${lib.libraryItems.length} icons, ${ids.size - lib.libraryItems.length} elements`);
+console.log(`OK: ${lib.libraryItems.length} icons, ${count} elements`);

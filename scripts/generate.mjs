@@ -1,10 +1,13 @@
 // Builds dist/system-design.excalidrawlib from the icon definitions below.
 // Run: npm run build   (no dependencies, Node 18+)
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
 
 export const OUT = fileURLToPath(new URL('../dist/system-design.excalidrawlib', import.meta.url));
+// Hand-drawn icons: icons/<Name>.excalidraw replaces the generated icon with that name, or adds a new one.
+const ICONS_DIR = fileURLToPath(new URL('../icons/', import.meta.url));
 
 // Fixed timestamp + hash-derived ids/seeds keep the output byte-stable, so diffs only show real changes.
 const CREATED = Date.UTC(2026, 10, 30);
@@ -482,14 +485,70 @@ export function build() {
       const bottom = Math.max(...corners.map((c) => c[1]));
       d.text(name, (Math.min(...xs) + Math.max(...xs)) / 2, bottom + 10, { size: 20 });
     }
-    return { id: makeId(`${name}/item`), status: 'published', name, created: CREATED, elements };
+    return item(name, elements);
   });
+  for (const { name: fileName, elements } of handDrawn()) {
+    const i = libraryItems.findIndex((it) => slug(it.name) === slug(fileName));
+    const name = i >= 0 ? libraryItems[i].name : fileName;
+    // Re-group under the icon's own group so it always drags as one unit, even if ungrouped while editing.
+    const groupId = makeId(`${name}/group`);
+    const grouped = elements.map((e) => (e.groupIds?.includes(groupId) ? e : { ...e, groupIds: [...(e.groupIds ?? []), groupId] }));
+    if (i >= 0) libraryItems[i] = item(name, grouped);
+    else libraryItems.push(item(name, grouped));
+  }
   return { type: 'excalidrawlib', version: 2, source: 'https://excalidraw.com', libraryItems };
+}
+
+const item = (name, elements) => ({ id: makeId(`${name}/item`), status: 'published', name, created: CREATED, elements });
+// Matches "Pub-Sub.excalidraw" to "Pub/Sub", since "/" can't be in a file name.
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const iconFile = (name) => join(ICONS_DIR, `${name.replace(/[^\w .-]/g, '-')}.excalidraw`);
+
+function handDrawn() {
+  if (!existsSync(ICONS_DIR)) return [];
+  return readdirSync(ICONS_DIR)
+    .filter((f) => f.endsWith('.excalidraw'))
+    .sort()
+    .map((f) => {
+      let scene;
+      try {
+        scene = JSON.parse(readFileSync(join(ICONS_DIR, f), 'utf8'));
+      } catch (e) {
+        throw new Error(`icons/${f}: not valid JSON (${e.message})`);
+      }
+      const elements = (scene.elements ?? []).filter((e) => !e.isDeleted);
+      if (!elements.length) throw new Error(`icons/${f}: has no elements`);
+      return { name: f.slice(0, -'.excalidraw'.length), elements };
+    });
+}
+
+// Writes icons to icons/<Name>.excalidraw so they can be opened and edited in Excalidraw.
+// `--all` writes every icon, skipping files that already exist.
+function eject(name) {
+  const items = build().libraryItems;
+  const all = name === '--all';
+  const picked = all ? items : items.filter((it) => slug(it.name) === slug(name ?? ''));
+  if (!picked.length) throw new Error(`No icon named "${name}". Names are listed in README.md.`);
+  mkdirSync(ICONS_DIR, { recursive: true });
+  for (const { name: iconName, elements } of picked) {
+    const file = iconFile(iconName);
+    if (existsSync(file)) {
+      if (!all) throw new Error(`${file} already exists; not overwriting your edits.`);
+      continue;
+    }
+    const scene = { type: 'excalidraw', version: 2, source: 'https://excalidraw.com', elements, appState: { viewBackgroundColor: '#ffffff' }, files: {} };
+    writeFileSync(file, JSON.stringify(scene, null, 2) + '\n');
+    console.log(`Wrote ${file}`);
+  }
 }
 
 export const serialize = (lib) => JSON.stringify(lib, null, 2) + '\n';
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  if (process.argv[2] === '--eject') {
+    eject(process.argv.slice(3).join(' '));
+    process.exit(0);
+  }
   mkdirSync(new URL('../dist/', import.meta.url), { recursive: true });
   const lib = build();
   writeFileSync(OUT, serialize(lib));
