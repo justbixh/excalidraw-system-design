@@ -1,4 +1,4 @@
-# draw-the-system
+# excalidraw-system-design
 
 Hand-drawn system design icons for [Excalidraw](https://excalidraw.com): databases, caches, queues, load balancers, users and the rest of the usual backend building blocks.
 
