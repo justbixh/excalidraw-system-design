@@ -32008,7 +32008,7 @@
           "version": 517,
           "versionNonce": 2063888452,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796070882060,
           "link": null,
           "locked": false,
@@ -32188,7 +32188,9 @@
           "startArrowhead": null,
           "endArrowhead": null,
           "polygon": true,
-          "index": "a0"
+          "index": "a0",
+          "created": null,
+          "hasTextLink": false
         },
         {
           "id": "umx3pt6s2-1",
@@ -32215,7 +32217,7 @@
           "version": 517,
           "versionNonce": 1695926212,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796070882060,
           "link": null,
           "locked": false,
@@ -32467,7 +32469,9 @@
           "startArrowhead": null,
           "endArrowhead": null,
           "polygon": true,
-          "index": "a1"
+          "index": "a1",
+          "created": null,
+          "hasTextLink": false
         }
       ]
     },
@@ -32505,11 +32509,13 @@
           "version": 544,
           "versionNonce": 1108356932,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796070882060,
           "link": null,
           "locked": false,
-          "index": "a0"
+          "index": "a0",
+          "created": null,
+          "hasTextLink": false
         },
         {
           "id": "pmx3pty59-1",
@@ -32539,11 +32545,13 @@
           "version": 544,
           "versionNonce": 1917953732,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796070882060,
           "link": null,
           "locked": false,
-          "index": "a1"
+          "index": "a1",
+          "created": null,
+          "hasTextLink": false
         },
         {
           "id": "pmx3pty59-2",
@@ -32570,11 +32578,13 @@
           "version": 544,
           "versionNonce": 444083780,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796070882060,
           "link": null,
           "locked": false,
-          "index": "a2"
+          "index": "a2",
+          "created": null,
+          "hasTextLink": false
         },
         {
           "id": "pmx3pty59-3",
@@ -32601,11 +32611,13 @@
           "version": 544,
           "versionNonce": 459392452,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796070882060,
           "link": null,
           "locked": false,
-          "index": "a3"
+          "index": "a3",
+          "created": null,
+          "hasTextLink": false
         }
       ]
     },

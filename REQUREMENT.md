@@ -1,1 +1,0 @@
-Problem: Excalidraw's default library has no system design components like database, Redis, cache, Kafka, server, user, load balancer, API gateway, and so on. Other tools like Eraser have them. I want to fill that gap for myself and share it with the community (I plan to submit it to libraries.excalidraw.com).
