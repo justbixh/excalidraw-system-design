@@ -8,6 +8,8 @@ import { join } from 'node:path';
 
 export const OUT = fileURLToPath(new URL('../dist/system-design.excalidrawlib', import.meta.url));
 // Hand-drawn icons: icons/<Name>.excalidraw replaces the generated icon with that name, or adds a new one.
+// One board holds every icon as a named frame; see boardIcons(). It is the main source of the library.
+export const BOARD = fileURLToPath(new URL('../logos-mono.excalidraw.md', import.meta.url));
 const ICONS_DIR = fileURLToPath(new URL('../icons/', import.meta.url));
 
 // Fixed timestamp + hash-derived ids/seeds keep the output byte-stable, so diffs only show real changes.
@@ -478,7 +480,16 @@ export const ICONS = [
   ['observability', 'Jaeger', tracing],
 ];
 
+// Re-group under the icon's own group so it always drags as one unit, even if ungrouped while editing.
+const regroup = (name, elements) => {
+  const groupId = makeId(`${name}/group`);
+  return elements.map((e) => (e.groupIds?.includes(groupId) ? e : { ...e, groupIds: [...(e.groupIds ?? []), groupId] }));
+};
+
 export function build() {
+  // With a board, the library is exactly the board's frames; the code-drawn ICONS below are only the fallback.
+  const fromBoard = boardIcons();
+  if (fromBoard.length) return { type: 'excalidrawlib', version: 2, source: 'https://excalidraw.com', libraryItems: fromBoard.map(({ name, elements }) => item(name, regroup(name, elements))) };
   const libraryItems = ICONS.map(([category, name, draw, { label = true } = {}]) => {
     const { d, elements } = makeDrawer(name, PALETTE[category]);
     draw(d);
@@ -495,9 +506,7 @@ export function build() {
   for (const { name: fileName, elements } of handDrawn()) {
     const i = libraryItems.findIndex((it) => slug(it.name) === slug(fileName));
     const name = i >= 0 ? libraryItems[i].name : fileName;
-    // Re-group under the icon's own group so it always drags as one unit, even if ungrouped while editing.
-    const groupId = makeId(`${name}/group`);
-    const grouped = elements.map((e) => (e.groupIds?.includes(groupId) ? e : { ...e, groupIds: [...(e.groupIds ?? []), groupId] }));
+    const grouped = regroup(name, elements);
     if (i >= 0) libraryItems[i] = item(name, grouped);
     else libraryItems.push(item(name, grouped));
   }
@@ -507,7 +516,6 @@ export function build() {
 const item = (name, elements) => ({ id: makeId(`${name}/item`), status: 'published', name, created: CREATED, elements });
 // Matches "Pub-Sub.excalidraw" to "Pub/Sub", since "/" can't be in a file name.
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-const iconFile = (name) => join(ICONS_DIR, `${name.replace(/[^\w .-]/g, '-')}.excalidraw.md`);
 
 // LZ-String decompressFromBase64, so we can read the Obsidian Excalidraw plugin's default `compressed-json` block without a dependency.
 const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=';
@@ -542,17 +550,53 @@ function lzDecode(input) {
 }
 
 // Reads icons/<Name>.excalidraw (plain JSON) or <Name>.excalidraw.md (Obsidian Excalidraw plugin note, compressed or not).
-function readScene(file, text) {
+export function readScene(file, text) {
   if (!file.endsWith('.md')) return JSON.parse(text);
   const m = text.match(/```(compressed-json|json)\s([\s\S]*?)```/);
   if (!m) throw new Error('no ```json or ```compressed-json block found');
   return JSON.parse(m[1] === 'json' ? m[2] : lzDecode(m[2]));
 }
 
+// board.excalidraw.md: each frame is one icon, named by the frame's name. Coordinates are stored relative
+// to the frame (inside PAD), so moving a frame on the board changes nothing. Unframed elements are ignored.
+export const PAD = 20;
+// The board is drawn for a dark canvas (white marks, dark knockouts). The library is used on Excalidraw's default
+// light canvas, so on a dark board the two ink colours are swapped. Other colours are left alone.
+const LIGHT_INK = { '#ffffff': '#1e1e1e', '#181818': '#ffffff' };
+const isDark = (hex = '#ffffff') => { const n = parseInt(hex.slice(1), 16); return (0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255)) / 255 < 0.4; };
+function boardIcons() {
+  if (!existsSync(BOARD)) return [];
+  const scene = readScene(BOARD, readFileSync(BOARD, 'utf8'));
+  const live = scene.elements.filter((e) => !e.isDeleted);
+  const swap = isDark(scene.appState?.viewBackgroundColor) ? (c) => LIGHT_INK[c] ?? c : (c) => c;
+  const seen = new Map();
+  return live
+    .filter((e) => e.type === 'frame')
+    // reading order: rows top to bottom (frames in a row share a top edge, within a 60px band), then left to right
+    .sort((a, b) => Math.round(a.y / 60) - Math.round(b.y / 60) || a.x - b.x)
+    .map((fr) => {
+      let name = fr.name?.trim();
+      assert.ok(name, 'board: a frame has no name (the name becomes the icon name)');
+      const n = (seen.get(name) ?? 0) + 1; // library item names must be unique
+      seen.set(name, n);
+      if (n > 1) name = `${name} ${n}`;
+      const elements = live
+        .filter((e) => e.frameId === fr.id)
+        .map((e, i) => ({ ...e, frameId: null, link: e.link ?? null, boundElements: e.boundElements ?? null, groupIds: e.groupIds ?? [], strokeColor: swap(e.strokeColor), backgroundColor: swap(e.backgroundColor), x: r2(e.x - fr.x - PAD), y: r2(e.y - fr.y - PAD), index: fracIndex(i) }));
+      assert.ok(elements.length, `board: frame "${name}" is empty`);
+      return { name, elements };
+    });
+}
+
 function handDrawn() {
-  if (!existsSync(ICONS_DIR)) return [];
+  const fromBoard = boardIcons();
   const seen = new Set();
-  return readdirSync(ICONS_DIR)
+  for (const { name } of fromBoard) {
+    assert.ok(!seen.has(name), `board: two frames are named "${name}"`);
+    seen.add(name);
+  }
+  if (!existsSync(ICONS_DIR)) return fromBoard;
+  return fromBoard.concat(readdirSync(ICONS_DIR)
     .filter((f) => f.endsWith('.excalidraw') || f.endsWith('.excalidraw.md'))
     .sort()
     .map((f) => {
@@ -568,7 +612,7 @@ function handDrawn() {
       if (seen.has(name)) throw new Error(`icons/${f}: duplicate of another file for "${name}"; keep one format`);
       seen.add(name);
       return { name, elements };
-    });
+    }));
 }
 
 // Obsidian Excalidraw plugin note: plain (uncompressed) JSON so diffs stay readable; the plugin accepts both.
@@ -591,33 +635,9 @@ ${JSON.stringify(scene, null, 2)}
 %%
 `;
 
-// Writes icons to icons/<Name>.excalidraw so they can be opened and edited in Excalidraw.
-// `--all` writes every icon, skipping files that already exist.
-function eject(name) {
-  const items = build().libraryItems;
-  const all = name === '--all';
-  const picked = all ? items : items.filter((it) => slug(it.name) === slug(name ?? ''));
-  if (!picked.length) throw new Error(`No icon named "${name}". Names are listed in README.md.`);
-  mkdirSync(ICONS_DIR, { recursive: true });
-  for (const { name: iconName, elements } of picked) {
-    const file = iconFile(iconName);
-    if (existsSync(file) || existsSync(file.slice(0, -3))) {
-      if (!all) throw new Error(`${file} already exists; not overwriting your edits.`);
-      continue;
-    }
-    const scene = { type: 'excalidraw', version: 2, source: 'https://excalidraw.com', elements, appState: { viewBackgroundColor: '#ffffff' }, files: {} };
-    writeFileSync(file, toNote(scene));
-    console.log(`Wrote ${file}`);
-  }
-}
-
 export const serialize = (lib) => JSON.stringify(lib, null, 2) + '\n';
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  if (process.argv[2] === '--eject') {
-    eject(process.argv.slice(3).join(' '));
-    process.exit(0);
-  }
   mkdirSync(new URL('../dist/', import.meta.url), { recursive: true });
   const lib = build();
   writeFileSync(OUT, serialize(lib));

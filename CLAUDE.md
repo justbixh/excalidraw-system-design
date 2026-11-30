@@ -4,33 +4,37 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-An Excalidraw icon library for backend system design diagrams. The library file is `dist/system-design.excalidrawlib`, meant for import through Excalidraw's Library panel and for submission to libraries.excalidraw.com. Node 18+, no dependencies, no `npm install`.
+An Excalidraw icon library for backend system design diagrams. The library file is `dist/system-design.excalidrawlib`, meant for import through Excalidraw's Library panel. Node 18+, no dependencies, no `npm install`.
 
 ## Commands
 
 ```sh
 npm run build              # regenerate dist/system-design.excalidrawlib
 npm run validate           # structural checks + fails if dist is stale (also `npm test`; CI runs this)
-npm run watch              # rebuild on changes in scripts/ or icons/
-npm run eject -- <Name>    # write a generated icon to icons/<Name>.excalidraw.md (never overwrites)
-npm run eject -- --all     # write every missing icon file
+npm run preview            # regenerate docs/preview.svg from the built library
+npm run watch              # rebuild on changes in scripts/ or logos-mono.excalidraw.md
 ```
 
-No linter and no other tests: `validate` is the whole check. After any change to `scripts/` or `icons/`, run `build` and then `validate`, and commit `dist/` together with the source change.
+No linter and no other tests: `validate` is the whole check. After any change to `scripts/` or `logos-mono.excalidraw.md`, run `build` and then `validate` (and `preview` if the icons changed), and commit `dist/` and `docs/preview.svg` together with the source change.
 
 ## Architecture
 
-**Two sources feed one output, and hand-drawn files win.**
+**One board is the source of truth.** `logos-mono.excalidraw.md` is an Excalidraw board (Obsidian plugin note, plain or compressed JSON) where each frame is one icon and the frame name is the icon name. `build()` in `scripts/generate.mjs` turns exactly those frames into library items:
 
-1. `scripts/generate.mjs` draws every icon in code. The `ICONS` array near the bottom is the library contents in panel order: `[category, name, drawingFn, opts?]`. Drawing functions get a builder `d` (`rect`, `ellipse`, `diamond`, `circle`, `dot`, `line`, `poly`, `arrow`, `text`, `cylinder`, `globe`) plus the `arc()` helper. The category picks the fill color from `PALETTE`. A name label is added under each icon unless `{ label: false }` is passed.
-2. `icons/<Name>.excalidraw.md` (Obsidian Excalidraw plugin notes, compressed or plain JSON) holds hand-edited Excalidraw scenes. Plain `<Name>.excalidraw` files still work; keep one format per name. In `build()`, each file replaces the generated icon whose name matches. Matching ignores case and punctuation, so `Pub-Sub.excalidraw.md` replaces "Pub/Sub". A file with an unknown name becomes a new icon appended at the end. **Every icon currently has a file in `icons/`**, so editing a drawing function in `generate.mjs` does nothing until that icon's file is deleted. Hand-drawn files get no auto label, and the build appends the icon's group id so the icon drags as one unit.
+- Frames are ordered by reading order (rows top to bottom in 60px bands, then left to right); that is the panel order.
+- Duplicate frame names get a number (`Server`, `Server 2`).
+- Positions become relative to the frame (inside `PAD`), shapes outside any frame are ignored, an empty or unnamed frame throws.
+- The board is drawn for a dark canvas (white marks, `#181818` knockouts). When the board background is dark, `#ffffff` and `#181818` are swapped to `#1e1e1e` and `#ffffff`, so the library works on a light canvas. Other colours are kept.
+- Missing fields are normalised (`link`, `boundElements`, `groupIds`), `index` is rebuilt per icon, and the icon's group id is appended so it drags as one unit.
 
-The output is deterministic. Element ids, seeds and group ids are hashes of `name/index`, and `CREATED` is a fixed timestamp. `validate.mjs` imports `build()` and `serialize()` and compares the result byte-for-byte with `dist`, so a hand edit to `dist` always fails validation.
+`backup/board.excalidraw.md` is the earlier pastel set. Nothing reads it. `scripts/generate.mjs` still contains the code-drawn `ICONS` and `makeDrawer` builder; they are only the fallback when the board file is missing, so editing them does nothing while the board exists. `scripts/preview.mjs` renders `docs/preview.svg` (every built icon on a tile, no text from inside the icons).
+
+The output is deterministic: element ids come from the board file, item and group ids are hashes of the name, and `CREATED` is a fixed timestamp. `validate.mjs` imports `build()` and `serialize()` and compares the result byte-for-byte with `dist`, so a hand edit to `dist` always fails validation.
 
 ## Design rules (enforced or intentional)
 
-- Only basic Excalidraw shapes and text: no images, frames, links or brand logos. Technology icons (Kafka, Redis, …) reuse the generic drawing for what the product does and carry the product name as the label. The validator enforces the allowed shape types.
-- Strokes are 2 or thicker; the validator rejects thinner ones. Use 4 for heavy emphasis.
-- Draw arrows inside icons with `d.arrow`, never Excalidraw arrow elements. `d.arrow` draws a curved `line` shaft plus a small chevron, because Excalidraw's own arrowheads (~30px) are too big for ~100px icons. Two-point arrows get a slight bow (`bend`, default 0.06; 0 makes them straight).
-- Text uses `fontFamily: 1` (Virgil) for compatibility, and its width is estimated (`shortcut:` comment in `d.text`).
+- Only basic Excalidraw shapes and text: rectangles, ellipses, diamonds, lines, arrows, text. No images, frames inside icons, or links. The validator enforces the allowed types.
+- Strokes are 2 or thicker; the validator rejects thinner ones. Solid marks use a transparent stroke and a fill.
+- Technology marks (Kafka, Redis, ...) are converted from Simple Icons (CC0), Lucide (ISC) and Devicon (MIT) path data; product marks belong to their owners. Keep the README's "Sources and licenses" section up to date when adding marks.
+- Don't edit the board while it is open in Obsidian from a script without care: the plugin merges by element id and rewrites the file. Prefer new element ids, and mark replaced elements `isDeleted` with a higher `version`.
 - Element ids only need to be unique within one item, because Excalidraw assigns fresh ids when an icon is placed.
