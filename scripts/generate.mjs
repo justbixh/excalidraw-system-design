@@ -1,6 +1,7 @@
 // Builds dist/system-design.excalidrawlib from the icon definitions below.
 // Run: npm run build   (no dependencies, Node 18+)
 import { writeFileSync, mkdirSync, readFileSync, readdirSync, existsSync } from 'node:fs';
+import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
@@ -25,6 +26,9 @@ const PALETTE = {
 const hash = (s) => createHash('sha1').update(s).digest();
 const makeId = (s) => hash(s).toString('base64url').slice(0, 20);
 const makeSeed = (s) => hash(s).readUInt32BE(0) >>> 1;
+// shortcut: fractional-index keys for < 3844 elements per icon (1-digit or 2-digit integer part).
+const B62 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+const fracIndex = (i) => (i < 62 ? `a${B62[i]}` : `b${B62[Math.floor(i / 62)]}${B62[i % 62]}`);
 const r2 = (n) => Math.round(n * 100) / 100;
 
 // Points along an ellipse arc; angles in degrees, y grows downward (90 = bottom, 270 = top).
@@ -69,6 +73,7 @@ function makeDrawer(name, fillColor) {
       updated: CREATED,
       link: null,
       locked: false,
+      index: fracIndex(elements.length), // 2.x sorts by this fractional index
     };
     elements.push(el);
     return el;
@@ -502,25 +507,89 @@ export function build() {
 const item = (name, elements) => ({ id: makeId(`${name}/item`), status: 'published', name, created: CREATED, elements });
 // Matches "Pub-Sub.excalidraw" to "Pub/Sub", since "/" can't be in a file name.
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-const iconFile = (name) => join(ICONS_DIR, `${name.replace(/[^\w .-]/g, '-')}.excalidraw`);
+const iconFile = (name) => join(ICONS_DIR, `${name.replace(/[^\w .-]/g, '-')}.excalidraw.md`);
+
+// LZ-String decompressFromBase64, so we can read the Obsidian Excalidraw plugin's default `compressed-json` block without a dependency.
+const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=';
+function lzDecode(input) {
+  const s = input.replace(/\s/g, '');
+  let pos = 0;
+  const read = (n) => {
+    let v = 0;
+    for (let k = 0; k < n; k++, pos++) v |= ((B64.indexOf(s[(pos / 6) | 0]) >> (5 - (pos % 6))) & 1) << k;
+    return v;
+  };
+  const ch = (c) => String.fromCharCode(read(c ? 16 : 8));
+  const dict = [0, 1, 2];
+  let enlarge = 4, size = 4, bits = 3;
+  const grow = () => { if (--enlarge === 0) enlarge = 2 ** bits++; };
+  const c0 = read(2);
+  if (c0 === 2) return '';
+  let w = ch(c0);
+  dict[3] = w;
+  const out = [w];
+  for (;;) {
+    if (pos > s.length * 6) throw new Error('truncated compressed-json');
+    let c = read(bits);
+    if (c < 2) { dict[size++] = ch(c); c = size - 1; grow(); }
+    else if (c === 2) return out.join('');
+    const entry = dict[c] ?? (c === size ? w + w[0] : assert.fail('bad compressed-json'));
+    out.push(entry);
+    dict[size++] = w + entry[0];
+    grow();
+    w = entry;
+  }
+}
+
+// Reads icons/<Name>.excalidraw (plain JSON) or <Name>.excalidraw.md (Obsidian Excalidraw plugin note, compressed or not).
+function readScene(file, text) {
+  if (!file.endsWith('.md')) return JSON.parse(text);
+  const m = text.match(/```(compressed-json|json)\s([\s\S]*?)```/);
+  if (!m) throw new Error('no ```json or ```compressed-json block found');
+  return JSON.parse(m[1] === 'json' ? m[2] : lzDecode(m[2]));
+}
 
 function handDrawn() {
   if (!existsSync(ICONS_DIR)) return [];
+  const seen = new Set();
   return readdirSync(ICONS_DIR)
-    .filter((f) => f.endsWith('.excalidraw'))
+    .filter((f) => f.endsWith('.excalidraw') || f.endsWith('.excalidraw.md'))
     .sort()
     .map((f) => {
       let scene;
       try {
-        scene = JSON.parse(readFileSync(join(ICONS_DIR, f), 'utf8'));
+        scene = readScene(f, readFileSync(join(ICONS_DIR, f), 'utf8'));
       } catch (e) {
-        throw new Error(`icons/${f}: not valid JSON (${e.message})`);
+        throw new Error(`icons/${f}: cannot read (${e.message})`);
       }
       const elements = (scene.elements ?? []).filter((e) => !e.isDeleted);
       if (!elements.length) throw new Error(`icons/${f}: has no elements`);
-      return { name: f.slice(0, -'.excalidraw'.length), elements };
+      const name = f.replace(/\.excalidraw(\.md)?$/, '');
+      if (seen.has(name)) throw new Error(`icons/${f}: duplicate of another file for "${name}"; keep one format`);
+      seen.add(name);
+      return { name, elements };
     });
 }
+
+// Obsidian Excalidraw plugin note: plain (uncompressed) JSON so diffs stay readable; the plugin accepts both.
+export const toNote = (scene) => `---
+excalidraw-plugin: parsed
+tags: [excalidraw]
+---
+==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠==
+
+
+# Excalidraw Data
+
+## Text Elements
+${scene.elements.filter((e) => e.type === 'text').map((e) => `${e.text} ^${e.id}\n`).join('\n')}
+%%
+## Drawing
+\`\`\`json
+${JSON.stringify(scene, null, 2)}
+\`\`\`
+%%
+`;
 
 // Writes icons to icons/<Name>.excalidraw so they can be opened and edited in Excalidraw.
 // `--all` writes every icon, skipping files that already exist.
@@ -532,12 +601,12 @@ function eject(name) {
   mkdirSync(ICONS_DIR, { recursive: true });
   for (const { name: iconName, elements } of picked) {
     const file = iconFile(iconName);
-    if (existsSync(file)) {
+    if (existsSync(file) || existsSync(file.slice(0, -3))) {
       if (!all) throw new Error(`${file} already exists; not overwriting your edits.`);
       continue;
     }
     const scene = { type: 'excalidraw', version: 2, source: 'https://excalidraw.com', elements, appState: { viewBackgroundColor: '#ffffff' }, files: {} };
-    writeFileSync(file, JSON.stringify(scene, null, 2) + '\n');
+    writeFileSync(file, toNote(scene));
     console.log(`Wrote ${file}`);
   }
 }

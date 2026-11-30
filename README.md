@@ -36,7 +36,7 @@ The diagram above is in [`docs/preview.excalidraw`](docs/preview.excalidraw). Op
 
 ## Editing and adding icons
 
-Each icon is a regular Excalidraw file in [`icons/`](icons). Open it, change it, save it, and run `npm run build` to update the library. [CONTRIBUTING.md](CONTRIBUTING.md) covers the details.
+Each icon is an Excalidraw note (`.excalidraw.md`, for the Obsidian Excalidraw plugin) in [`icons/`](icons). Open it, change it, save it, and run `npm run build` to update the library. [CONTRIBUTING.md](CONTRIBUTING.md) covers the details.
 
 ## License
 

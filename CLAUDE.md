@@ -12,7 +12,7 @@ An Excalidraw icon library for backend system design diagrams. The library file 
 npm run build              # regenerate dist/system-design.excalidrawlib
 npm run validate           # structural checks + fails if dist is stale (also `npm test`; CI runs this)
 npm run watch              # rebuild on changes in scripts/ or icons/
-npm run eject -- <Name>    # write a generated icon to icons/<Name>.excalidraw (never overwrites)
+npm run eject -- <Name>    # write a generated icon to icons/<Name>.excalidraw.md (never overwrites)
 npm run eject -- --all     # write every missing icon file
 ```
 
@@ -23,7 +23,7 @@ No linter and no other tests: `validate` is the whole check. After any change to
 **Two sources feed one output, and hand-drawn files win.**
 
 1. `scripts/generate.mjs` draws every icon in code. The `ICONS` array near the bottom is the library contents in panel order: `[category, name, drawingFn, opts?]`. Drawing functions get a builder `d` (`rect`, `ellipse`, `diamond`, `circle`, `dot`, `line`, `poly`, `arrow`, `text`, `cylinder`, `globe`) plus the `arc()` helper. The category picks the fill color from `PALETTE`. A name label is added under each icon unless `{ label: false }` is passed.
-2. `icons/<Name>.excalidraw` holds hand-edited Excalidraw scenes. In `build()`, each file replaces the generated icon whose name matches. Matching ignores case and punctuation, so `Pub-Sub.excalidraw` replaces "Pub/Sub". A file with an unknown name becomes a new icon appended at the end. **Every icon currently has a file in `icons/`**, so editing a drawing function in `generate.mjs` does nothing until that icon's file is deleted. Hand-drawn files get no auto label, and the build appends the icon's group id so the icon drags as one unit.
+2. `icons/<Name>.excalidraw.md` (Obsidian Excalidraw plugin notes, compressed or plain JSON) holds hand-edited Excalidraw scenes. Plain `<Name>.excalidraw` files still work; keep one format per name. In `build()`, each file replaces the generated icon whose name matches. Matching ignores case and punctuation, so `Pub-Sub.excalidraw.md` replaces "Pub/Sub". A file with an unknown name becomes a new icon appended at the end. **Every icon currently has a file in `icons/`**, so editing a drawing function in `generate.mjs` does nothing until that icon's file is deleted. Hand-drawn files get no auto label, and the build appends the icon's group id so the icon drags as one unit.
 
 The output is deterministic. Element ids, seeds and group ids are hashes of `name/index`, and `CREATED` is a fixed timestamp. `validate.mjs` imports `build()` and `serialize()` and compares the result byte-for-byte with `dist`, so a hand edit to `dist` always fails validation.
 
