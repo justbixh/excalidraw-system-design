@@ -6,7 +6,7 @@ You only need Node 18 or newer; there are no dependencies to install.
 
 `dist/system-design.excalidrawlib` is generated. Don't edit it by hand: `npm run validate` fails if it differs from what `npm run build` produces.
 
-Every icon lives on one Excalidraw board, [`logos-mono.excalidraw.md`](logos-mono.excalidraw.md). Each **frame** is one icon, and the frame's name is the icon's name. The board is an Obsidian Excalidraw plugin note, so open it with that plugin (it saves back to the same file). [`backup/board.excalidraw.md`](backup/board.excalidraw.md) is the earlier pastel set, kept for reference; the build ignores it.
+Every icon lives on one Excalidraw board, [`logos-mono.excalidraw.md`](logos-mono-bkp2.excalidraw.md). Each **frame** is one icon, and the frame's name is the icon's name. The board is an Obsidian Excalidraw plugin note, so open it with that plugin (it saves back to the same file). [`backup/board.excalidraw.md`](backup/board.excalidraw.md) is the earlier pastel set, kept for reference; the build ignores it.
 
 ## Adding or changing an icon
 
