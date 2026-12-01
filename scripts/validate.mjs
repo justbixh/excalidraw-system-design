@@ -23,6 +23,7 @@ for (const item of lib.libraryItems) {
   const where = `item "${item.name}"`;
   assert.ok(typeof item.name === 'string' && item.name.trim(), `${where}: missing name`);
   assert.ok(!names.has(item.name), `${where}: duplicate name`);
+  assert.ok(item.name.includes(' | '), `${where}: no search keywords, add its name to scripts/keywords.mjs (Excalidraw search only matches the item name)`);
   names.add(item.name);
   assert.ok(typeof item.id === 'string' && !ids.has(item.id), `${where}: missing or duplicate id`);
   ids.add(item.id);

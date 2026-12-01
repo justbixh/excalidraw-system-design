@@ -6,7 +6,7 @@
     {
       "id": "yHZe3QSKztlkg8Mp-aQI",
       "status": "published",
-      "name": "Cron Job",
+      "name": "Cron Job | cron scheduler schedule timer job task batch clock",
       "created": 1795996800000,
       "elements": [
         {
@@ -452,7 +452,7 @@
     {
       "id": "Z025_-tagU1IQDlI7p3W",
       "status": "published",
-      "name": "External API",
+      "name": "External API | third-party 3rd-party integration webhook http api",
       "created": 1795996800000,
       "elements": [
         {
@@ -686,7 +686,7 @@
     {
       "id": "Rm23vrOLfJttCDZHbscj",
       "status": "published",
-      "name": "Logs",
+      "name": "Logs | logging log file audit observability",
       "created": 1795996800000,
       "elements": [
         {
@@ -1010,9 +1010,9 @@
       ]
     },
     {
-      "id": "OjPuzSQlythqng6CWg1r",
+      "id": "9a22thJW_K81h9fGaljV",
       "status": "published",
-      "name": "Server",
+      "name": "Server (outline) | host machine vm instance backend rack node compute",
       "created": 1795996800000,
       "elements": [
         {
@@ -1031,7 +1031,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": {
@@ -1065,7 +1065,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1097,7 +1097,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1145,7 +1145,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1193,7 +1193,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1241,7 +1241,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": {
@@ -1275,7 +1275,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1307,7 +1307,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1355,7 +1355,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1403,7 +1403,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1451,7 +1451,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": {
@@ -1485,7 +1485,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1517,7 +1517,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1565,7 +1565,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1613,7 +1613,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "fvdCKjbSD90tlBLEaHl-"
+            "-ts5rGNcqPACpFHFpMoq"
           ],
           "frameId": null,
           "roundness": null,
@@ -1648,9 +1648,9 @@
       ]
     },
     {
-      "id": "Gi_L2HQ4CVN-EllQiXo5",
+      "id": "OjPuzSQlythqng6CWg1r",
       "status": "published",
-      "name": "Server 2",
+      "name": "Server | host machine vm instance backend rack node compute",
       "created": 1795996800000,
       "elements": [
         {
@@ -1670,7 +1670,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-2",
-            "uDD-0w9lXbQDdKzREj6z"
+            "fvdCKjbSD90tlBLEaHl-"
           ],
           "frameId": null,
           "roundness": null,
@@ -1799,7 +1799,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-2",
-            "uDD-0w9lXbQDdKzREj6z"
+            "fvdCKjbSD90tlBLEaHl-"
           ],
           "frameId": null,
           "roundness": null,
@@ -1928,7 +1928,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-2",
-            "uDD-0w9lXbQDdKzREj6z"
+            "fvdCKjbSD90tlBLEaHl-"
           ],
           "frameId": null,
           "roundness": null,
@@ -1961,7 +1961,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-2",
-            "uDD-0w9lXbQDdKzREj6z"
+            "fvdCKjbSD90tlBLEaHl-"
           ],
           "frameId": null,
           "roundness": null,
@@ -1980,9 +1980,9 @@
       ]
     },
     {
-      "id": "DJVy7kz8cQaIT-UgjFSr",
+      "id": "zlLh9RehBjGTHt50xENA",
       "status": "published",
-      "name": "Server 3",
+      "name": "Server (outline 2) | host machine vm instance backend rack node compute",
       "created": 1795996800000,
       "elements": [
         {
@@ -2002,7 +2002,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3oru0r-1",
-            "yfjS7Ufi7_iBsu1Oc0Hu"
+            "kNTIqni9tQJhKDEG9Ntm"
           ],
           "frameId": null,
           "roundness": null,
@@ -2115,7 +2115,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3oru0r-1",
-            "yfjS7Ufi7_iBsu1Oc0Hu"
+            "kNTIqni9tQJhKDEG9Ntm"
           ],
           "frameId": null,
           "roundness": null,
@@ -2280,7 +2280,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3oru0r-1",
-            "yfjS7Ufi7_iBsu1Oc0Hu"
+            "kNTIqni9tQJhKDEG9Ntm"
           ],
           "frameId": null,
           "roundness": null,
@@ -2329,7 +2329,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3oru0r-1",
-            "yfjS7Ufi7_iBsu1Oc0Hu"
+            "kNTIqni9tQJhKDEG9Ntm"
           ],
           "frameId": null,
           "roundness": null,
@@ -2430,7 +2430,7 @@
     {
       "id": "cI90BijzvJoLDxkP14o3",
       "status": "published",
-      "name": "Auth Service",
+      "name": "Auth Service | auth authentication authorization login security identity oauth jwt lock",
       "created": 1795996800000,
       "elements": [
         {
@@ -2920,7 +2920,7 @@
     {
       "id": "DB-9kDW-NNKTv9wx_2wl",
       "status": "published",
-      "name": "Load Balancer",
+      "name": "Load Balancer | lb balancer proxy traffic distribute haproxy",
       "created": 1795996800000,
       "elements": [
         {
@@ -3747,7 +3747,7 @@
     {
       "id": "B5lPaTxRreD7dlIMaZ6w",
       "status": "published",
-      "name": "Nginx",
+      "name": "Nginx | web server reverse proxy proxy http lb",
       "created": 1795996800000,
       "elements": [
         {
@@ -4037,7 +4037,7 @@
     {
       "id": "1wAY9QaxeZNZ0gJzX9vX",
       "status": "published",
-      "name": "REST",
+      "name": "REST | http api json restful protocol",
       "created": 1795996800000,
       "elements": [
         {
@@ -4507,7 +4507,7 @@
     {
       "id": "_STZ7OXFgXmw9Qxm7Syx",
       "status": "published",
-      "name": "gRPC",
+      "name": "gRPC | rpc protobuf protocol http2 api",
       "created": 1795996800000,
       "elements": [
         {
@@ -7046,7 +7046,7 @@
     {
       "id": "pVcPQBcoG757-IPnkTdR",
       "status": "published",
-      "name": "SSE",
+      "name": "SSE | server-sent events stream streaming http realtime push",
       "created": 1795996800000,
       "elements": [
         {
@@ -7471,7 +7471,7 @@
     {
       "id": "jrjJ6FxBNbXdmmxNs1SG",
       "status": "published",
-      "name": "WebSocket",
+      "name": "WebSocket | ws socket realtime bidirectional push protocol",
       "created": 1795996800000,
       "elements": [
         {
@@ -8557,7 +8557,7 @@
     {
       "id": "HCAh7by4sRmGyg5I6QLF",
       "status": "published",
-      "name": "MQTT",
+      "name": "MQTT | iot pubsub broker messaging protocol",
       "created": 1795996800000,
       "elements": [
         {
@@ -9481,7 +9481,7 @@
     {
       "id": "IR3zgluLIHjc5sjlmTRI",
       "status": "published",
-      "name": "Message Queue",
+      "name": "Message Queue | mq queue broker messaging async fifo",
       "created": 1795996800000,
       "elements": [
         {
@@ -9854,7 +9854,7 @@
     {
       "id": "HFbT4t8rTysoHaFRXmrO",
       "status": "published",
-      "name": "Pub/Sub",
+      "name": "Pub/Sub | pubsub publish subscribe topic event messaging broker",
       "created": 1795996800000,
       "elements": [
         {
@@ -10218,7 +10218,7 @@
     {
       "id": "iGOZLZ2uoywIJneQ3vyu",
       "status": "published",
-      "name": "Kafka",
+      "name": "Kafka | event stream streaming log broker queue messaging pubsub",
       "created": 1795996800000,
       "elements": [
         {
@@ -11880,7 +11880,7 @@
     {
       "id": "HCikM_a_42X0J0LKCSBx",
       "status": "published",
-      "name": "RabbitMQ",
+      "name": "RabbitMQ | rabbit amqp mq broker queue messaging",
       "created": 1795996800000,
       "elements": [
         {
@@ -12486,7 +12486,7 @@
     {
       "id": "VHsYiMUzAnVolbmcUZ6D",
       "status": "published",
-      "name": "Amazon SQS",
+      "name": "Amazon SQS | sqs aws queue mq message broker messaging",
       "created": 1795996800000,
       "elements": [
         {
@@ -14430,9 +14430,9 @@
       ]
     },
     {
-      "id": "3Nw-ppSuVL4J1cLMtAIP",
+      "id": "HqysUwPrP6UdWY_DXlRN",
       "status": "published",
-      "name": "Message Queue 2",
+      "name": "Message Queue (outline 2) | mq queue broker messaging async fifo",
       "created": 1795996800000,
       "elements": [
         {
@@ -14452,7 +14452,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3ovdbv-1",
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -14500,7 +14500,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -14549,7 +14549,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3ovdbv-1",
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -14634,7 +14634,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3ovdbv-1",
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -14763,7 +14763,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3ovdbv-1",
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -14924,7 +14924,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3ovdbv-1",
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -14976,7 +14976,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -15169,7 +15169,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3ovdbv-1",
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -15221,7 +15221,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -15414,7 +15414,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3ovdbv-1",
-            "IM6455KupEFsbnNMXEV-"
+            "Dbcw_ltWxUXZgounM4_N"
           ],
           "frameId": null,
           "roundness": null,
@@ -15453,9 +15453,9 @@
       ]
     },
     {
-      "id": "ymB2uWfe9tX4XFNA9Lob",
+      "id": "Qm_6oB4dXIRxmGvmhknG",
       "status": "published",
-      "name": "Message Queue 3",
+      "name": "Message Queue (outline 3) | mq queue broker messaging async fifo",
       "created": 1795996800000,
       "elements": [
         {
@@ -15475,16 +15475,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1272811716,
-          "version": 266,
-          "versionNonce": 386835337,
+          "version": 269,
+          "versionNonce": 289898151,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a0",
@@ -15524,16 +15524,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1861670980,
-          "version": 210,
-          "versionNonce": 1986218601,
+          "version": 213,
+          "versionNonce": 670196553,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a1",
@@ -15577,16 +15577,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 2122002372,
-          "version": 364,
-          "versionNonce": 373298505,
+          "version": 367,
+          "versionNonce": 1364136391,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a2",
@@ -15626,16 +15626,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1518901060,
-          "version": 428,
-          "versionNonce": 2046854185,
+          "version": 431,
+          "versionNonce": 2084114985,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a3",
@@ -15675,16 +15675,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 796724932,
-          "version": 289,
-          "versionNonce": 764417801,
+          "version": 292,
+          "versionNonce": 1295466727,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a4",
@@ -15760,16 +15760,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1844876868,
-          "version": 433,
-          "versionNonce": 862604777,
+          "version": 436,
+          "versionNonce": 898032905,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a5",
@@ -15889,16 +15889,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1121136068,
-          "version": 289,
-          "versionNonce": 848996553,
+          "version": 292,
+          "versionNonce": 1988922375,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a6",
@@ -16050,16 +16050,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 254858564,
-          "version": 289,
-          "versionNonce": 1690085289,
+          "version": 292,
+          "versionNonce": 1867996137,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a7",
@@ -16103,16 +16103,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1617792196,
-          "version": 231,
-          "versionNonce": 1140574857,
+          "version": 234,
+          "versionNonce": 1498116903,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a8",
@@ -16296,16 +16296,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1747407940,
-          "version": 289,
-          "versionNonce": 2031325545,
+          "version": 292,
+          "versionNonce": 1236661961,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "a9",
@@ -16349,16 +16349,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1950100420,
-          "version": 231,
-          "versionNonce": 156204105,
+          "version": 234,
+          "versionNonce": 1306555975,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "aA",
@@ -16542,16 +16542,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1724519236,
-          "version": 289,
-          "versionNonce": 1149963049,
+          "version": 292,
+          "versionNonce": 1463694761,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "aB",
@@ -16595,16 +16595,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 774834884,
-          "version": 210,
-          "versionNonce": 1932639753,
+          "version": 213,
+          "versionNonce": 1797789031,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "aC",
@@ -16648,16 +16648,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1024004676,
-          "version": 212,
-          "versionNonce": 1144984809,
+          "version": 215,
+          "versionNonce": 1260099721,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "aD",
@@ -16701,16 +16701,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 37104068,
-          "version": 213,
-          "versionNonce": 2067697609,
+          "version": 216,
+          "versionNonce": 946786439,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "aE",
@@ -16750,16 +16750,16 @@
           "opacity": 100,
           "groupIds": [
             "PvPlz2DXf69508YgXGGHb",
-            "E0fgyHHVw1G-n-SQU7iC"
+            "rCx-RtPI-vypOLLZFQF8"
           ],
           "frameId": null,
           "roundness": null,
           "seed": 1624527172,
-          "version": 218,
-          "versionNonce": 1582018217,
+          "version": 221,
+          "versionNonce": 1728683881,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148708077,
+          "updated": 1796150864809,
           "link": null,
           "locked": false,
           "index": "aF",
@@ -16789,9 +16789,9 @@
       ]
     },
     {
-      "id": "QnZPwnKj5BU5_3MqYPCe",
+      "id": "GPrInaZ5XqDNPtvNMrGy",
       "status": "published",
-      "name": "Pub/Sub 2",
+      "name": "Pub/Sub (outline 2) | pubsub publish subscribe topic event messaging broker",
       "created": 1795996800000,
       "elements": [
         {
@@ -16811,7 +16811,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -16924,7 +16924,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -16973,7 +16973,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17026,7 +17026,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17171,7 +17171,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17220,7 +17220,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17269,7 +17269,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17354,7 +17354,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17407,7 +17407,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17552,7 +17552,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17617,7 +17617,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17670,7 +17670,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17815,7 +17815,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17900,7 +17900,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -17953,7 +17953,7 @@
           "opacity": 100,
           "groupIds": [
             "ngmx3p6s92-32",
-            "k3cwy3XbLoSMU-KZ0YXD"
+            "5pE1bfLJcD62V3kLkY1k"
           ],
           "frameId": null,
           "roundness": null,
@@ -18086,7 +18086,7 @@
     {
       "id": "3u1NczY5XrJ02UXuXEb9",
       "status": "published",
-      "name": "Database",
+      "name": "Database | db sql datastore rdbms relational storage data table",
       "created": 1795996800000,
       "elements": [
         {
@@ -18593,7 +18593,7 @@
     {
       "id": "i4qshMU-kIkZKjyLawJt",
       "status": "published",
-      "name": "PostgreSQL",
+      "name": "PostgreSQL | postgres pg db database sql rdbms relational",
       "created": 1795996800000,
       "elements": [
         {
@@ -21527,7 +21527,7 @@
     {
       "id": "JHDteKnygI8ZlYJhz3j1",
       "status": "published",
-      "name": "MongoDB",
+      "name": "MongoDB | mongo db database nosql document",
       "created": 1795996800000,
       "elements": [
         {
@@ -22017,7 +22017,7 @@
     {
       "id": "2Acsm7A-g2fvVRu2M_FZ",
       "status": "published",
-      "name": "MySQL",
+      "name": "MySQL | db database sql rdbms relational mariadb",
       "created": 1795996800000,
       "elements": [
         {
@@ -24505,7 +24505,7 @@
     {
       "id": "D3O_B10Pf5bWD6PcOFfu",
       "status": "published",
-      "name": "Cassandra",
+      "name": "Cassandra | db database nosql wide-column column",
       "created": 1795996800000,
       "elements": [
         {
@@ -27667,7 +27667,7 @@
     {
       "id": "fdyUrAO248PKO-ycMtjy",
       "status": "published",
-      "name": "Cassandra 2",
+      "name": "Cassandra 2 | db database nosql wide-column column",
       "created": 1795996800000,
       "elements": [
         {
@@ -27906,7 +27906,7 @@
     {
       "id": "viflsYYFIaSCdTYnzWNT",
       "status": "published",
-      "name": "CouchDB",
+      "name": "CouchDB | couch db database nosql document",
       "created": 1795996800000,
       "elements": [
         {
@@ -28623,7 +28623,7 @@
     {
       "id": "uu3fpAI9XzGKcne9tLJq",
       "status": "published",
-      "name": "Redis",
+      "name": "Redis | db database cache in-memory key-value kv nosql store",
       "created": 1795996800000,
       "elements": [
         {
@@ -29842,7 +29842,7 @@
     {
       "id": "HHF1B3K5S20zU1SJ0LR5",
       "status": "published",
-      "name": "Redis (current)",
+      "name": "Redis (current) | db database cache in-memory key-value kv nosql store",
       "created": 1795996800000,
       "elements": [
         {
@@ -30618,9 +30618,9 @@
       ]
     },
     {
-      "id": "939XKKGLp4yaSKzSWMd0",
+      "id": "l9MX1FwCu17xGhnDqeTU",
       "status": "published",
-      "name": "Database 2",
+      "name": "Database (outline 2) | db sql datastore rdbms relational storage data table",
       "created": 1795996800000,
       "elements": [
         {
@@ -30640,7 +30640,7 @@
           "opacity": 100,
           "groupIds": [
             "3yGUAPivT_ce9k7FX3D7G",
-            "PVQKkbPsttfQQOajHWmG"
+            "filBH-tzqai7D5QBS25e"
           ],
           "frameId": null,
           "roundness": null,
@@ -30781,7 +30781,7 @@
           "opacity": 100,
           "groupIds": [
             "3yGUAPivT_ce9k7FX3D7G",
-            "PVQKkbPsttfQQOajHWmG"
+            "filBH-tzqai7D5QBS25e"
           ],
           "frameId": null,
           "roundness": null,
@@ -30802,7 +30802,7 @@
     {
       "id": "eCmVo_skOoQIR2CQqMFB",
       "status": "published",
-      "name": "Cache",
+      "name": "Cache | caching in-memory memory fast lookup redis memcached",
       "created": 1795996800000,
       "elements": [
         {
@@ -31057,7 +31057,7 @@
     {
       "id": "6oTIEa7fULIfigigtDjk",
       "status": "published",
-      "name": "Key-Value Store",
+      "name": "Key-Value Store | kv db database nosql dictionary hash map store",
       "created": 1795996800000,
       "elements": [
         {
@@ -31276,7 +31276,7 @@
           "x": 23.24,
           "y": 1.31,
           "width": 9.410491943359375,
-          "height": 21.39850533896346,
+          "height": 42.79701067792692,
           "angle": 0,
           "strokeColor": "#1e1e1e",
           "backgroundColor": "transparent",
@@ -31291,16 +31291,15 @@
           "frameId": null,
           "roundness": null,
           "seed": 1806533415,
-          "version": 131,
-          "versionNonce": 514733959,
+          "version": 138,
+          "versionNonce": 49327360,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796150045564,
-          "link": null,
+          "updated": 1796151933761,
           "locked": false,
           "index": "a5",
-          "text": "K",
-          "originalText": "K",
+          "text": "K\n",
+          "originalText": "K\n",
           "fontSize": 17.118804271170767,
           "fontFamily": 8,
           "textAlign": "center",
@@ -31310,9 +31309,10 @@
           "lineHeight": 1.25,
           "created": 1796147365332,
           "hasTextLink": false,
-          "rawText": "K",
+          "rawText": "K\n",
           "labelPosition": null,
-          "baseFontSize": null
+          "baseFontSize": null,
+          "link": null
         },
         {
           "id": "StzyGlVA",
@@ -31363,7 +31363,7 @@
     {
       "id": "tvsBv1stKeEWC5jBlwoO",
       "status": "published",
-      "name": "Elasticsearch",
+      "name": "Elasticsearch | elastic es search index lucene opensearch db database",
       "created": 1795996800000,
       "elements": [
         {
@@ -31595,7 +31595,7 @@
     {
       "id": "6ET-9z3rruSHxsql-hXO",
       "status": "published",
-      "name": "Amazon S3",
+      "name": "Amazon S3 | s3 aws object storage bucket blob file storage cloud",
       "created": 1795996800000,
       "elements": [
         {
@@ -33931,7 +33931,7 @@
     {
       "id": "KJP0iLowNjsBFFfqMuAu",
       "status": "published",
-      "name": "Linux",
+      "name": "Linux | os operating system tux unix",
       "created": 1795996800000,
       "elements": [
         {
@@ -37485,7 +37485,7 @@
     {
       "id": "2e3qLHmTgGSlhdzZT-83",
       "status": "published",
-      "name": "Docker",
+      "name": "Docker | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -39151,7 +39151,7 @@
     {
       "id": "bLm42WFHCmIo2jVVtfc_",
       "status": "published",
-      "name": "Docker (current)",
+      "name": "Docker (current) | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -39459,7 +39459,7 @@
     {
       "id": "afJlD8PYpMoDhqzNIuL4",
       "status": "published",
-      "name": "Container",
+      "name": "Container | docker box image pod runtime",
       "created": 1795996800000,
       "elements": [
         {
@@ -39830,9 +39830,9 @@
       ]
     },
     {
-      "id": "wQ1uch6i8TLYMFrWpDya",
+      "id": "Zk-_V0UnvwclsZJJrnfC",
       "status": "published",
-      "name": "Container 2",
+      "name": "Container (outline 2) | docker box image pod runtime",
       "created": 1795996800000,
       "elements": [
         {
@@ -39852,7 +39852,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -39885,7 +39885,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -39934,7 +39934,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -39983,7 +39983,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40032,7 +40032,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40081,7 +40081,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40130,7 +40130,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40179,7 +40179,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40228,7 +40228,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40277,7 +40277,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40326,7 +40326,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40399,7 +40399,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40764,7 +40764,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40797,7 +40797,7 @@
           "opacity": 100,
           "groupIds": [
             "w1cLwH7uP2kG8oPH_rGO4",
-            "zpIoWIt0UCZLfnPS0JBj"
+            "0EegF9_BVtkMgtCoKFPc"
           ],
           "frameId": null,
           "roundness": null,
@@ -40892,9 +40892,9 @@
       ]
     },
     {
-      "id": "rxSfn9zCzPsFkW8emafd",
+      "id": "LvUIMo9RZcKJmWJGmJ_d",
       "status": "published",
-      "name": "Kubernetes",
+      "name": "Kubernetes (k8s) | k8s kube cluster orchestration container pod",
       "created": 1795996800000,
       "elements": [
         {
@@ -40914,7 +40914,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -41103,7 +41103,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -42520,7 +42520,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -42625,7 +42625,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -42746,7 +42746,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -42851,7 +42851,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -42956,7 +42956,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -43061,7 +43061,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -43166,7 +43166,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -43271,7 +43271,7 @@
           "opacity": 100,
           "groupIds": [
             "mg-4",
-            "8d3qzjfTFiDmvvQR3OlC"
+            "OSwmTZejkgS_02JsVwam"
           ],
           "frameId": null,
           "roundness": null,
@@ -43336,7 +43336,7 @@
     {
       "id": "PVQbZpGysGR-pffTnnpo",
       "status": "published",
-      "name": "K3s",
+      "name": "K3s | k8s kubernetes lightweight cluster orchestration",
       "created": 1795996800000,
       "elements": [
         {
@@ -43932,7 +43932,7 @@
     {
       "id": "SV0kKP-jRWui4ZcoYS9b",
       "status": "published",
-      "name": "GitHub",
+      "name": "GitHub | git vcs repo source code ci",
       "created": 1795996800000,
       "elements": [
         {
@@ -44692,7 +44692,7 @@
     {
       "id": "PbnTgQmaOEdpC3toe5Y5",
       "status": "published",
-      "name": "AI",
+      "name": "AI | ml llm artificial intelligence model machine learning sparkle",
       "created": 1795996800000,
       "elements": [
         {
@@ -45212,7 +45212,7 @@
     {
       "id": "RguTGysRRnHCx5zZ0ji7",
       "status": "published",
-      "name": "Claude",
+      "name": "Claude | anthropic ai llm assistant model",
       "created": 1795996800000,
       "elements": [
         {
@@ -45908,7 +45908,7 @@
     {
       "id": "wIM6NIF035UHOhuspGEK",
       "status": "published",
-      "name": "Claude Code",
+      "name": "Claude Code | anthropic ai llm cli agent coding",
       "created": 1795996800000,
       "elements": [
         {
@@ -46195,7 +46195,7 @@
     {
       "id": "0h9CCHzGE_1qp5hbkGqn",
       "status": "published",
-      "name": "Spring Boot",
+      "name": "Spring Boot | java spring jvm framework backend",
       "created": 1795996800000,
       "elements": [
         {
@@ -46898,7 +46898,7 @@
     {
       "id": "iPS4BiYSEabUASTbedTx",
       "status": "published",
-      "name": "Go",
+      "name": "Go | golang language backend",
       "created": 1795996800000,
       "elements": [
         {
@@ -48012,7 +48012,7 @@
     {
       "id": "WSb0YFmvuZqgXZ3LPYWf",
       "status": "published",
-      "name": "AWS",
+      "name": "AWS | amazon cloud",
       "created": 1795996800000,
       "elements": [
         {
@@ -50278,7 +50278,7 @@
     {
       "id": "DhHeqg-PXc1LbIqYTSjw",
       "status": "published",
-      "name": "OpenTelemetry",
+      "name": "OpenTelemetry | otel telemetry tracing metrics logs observability",
       "created": 1795996800000,
       "elements": [
         {
@@ -51096,7 +51096,7 @@
     {
       "id": "wWzIng7VvmkxR5pPW3qj",
       "status": "published",
-      "name": "Alert",
+      "name": "Alert | alarm notification bell pager warning",
       "created": 1795996800000,
       "elements": [
         {
@@ -51503,7 +51503,7 @@
     {
       "id": "bfB1orSAL77Pvj0UVoJ5",
       "status": "published",
-      "name": "User",
+      "name": "User | person actor customer client human account",
       "created": 1795996800000,
       "elements": [
         {
@@ -52001,7 +52001,7 @@
     {
       "id": "hxdHknen3jaH_vWmf932",
       "status": "published",
-      "name": "Phone",
+      "name": "Phone | mobile app ios android device client smartphone",
       "created": 1795996800000,
       "elements": [
         {
@@ -52147,7 +52147,7 @@
     {
       "id": "5Onq2qMESTJ9SUBKQt0R",
       "status": "published",
-      "name": "Web Client",
+      "name": "Web Client | browser frontend web app ui client website",
       "created": 1795996800000,
       "elements": [
         {
@@ -52429,9 +52429,9 @@
       ]
     },
     {
-      "id": "HE7K2mKgQN05oWeLS4Q_",
+      "id": "oUGbgtf_RexKNG431U78",
       "status": "published",
-      "name": "Amazon S3 2",
+      "name": "Amazon S3 (solid 2) | s3 aws object storage bucket blob file storage cloud",
       "created": 1795996800000,
       "elements": [
         {
@@ -52451,7 +52451,7 @@
           "opacity": 100,
           "groupIds": [
             "m4JCGtprb5FtJvu4hAVEA",
-            "awXyPosZZt1U_YZ1QXqc"
+            "i3uYCNZ1nI0ryjSNp0xq"
           ],
           "frameId": null,
           "roundness": null,
@@ -52512,7 +52512,7 @@
           "opacity": 100,
           "groupIds": [
             "m4JCGtprb5FtJvu4hAVEA",
-            "awXyPosZZt1U_YZ1QXqc"
+            "i3uYCNZ1nI0ryjSNp0xq"
           ],
           "frameId": null,
           "roundness": null,
@@ -52545,7 +52545,7 @@
           "opacity": 100,
           "groupIds": [
             "m4JCGtprb5FtJvu4hAVEA",
-            "awXyPosZZt1U_YZ1QXqc"
+            "i3uYCNZ1nI0ryjSNp0xq"
           ],
           "frameId": null,
           "roundness": null,
@@ -52564,9 +52564,9 @@
       ]
     },
     {
-      "id": "X48srTNPKKlwgOwIBB7A",
+      "id": "tkQZIQ3rAssJGubUBEd4",
       "status": "published",
-      "name": "Docker 2",
+      "name": "Docker (solid 2) | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -52586,7 +52586,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -52659,7 +52659,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -53024,7 +53024,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -53057,7 +53057,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -53090,7 +53090,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -53123,7 +53123,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -53156,7 +53156,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -53189,7 +53189,7 @@
           "opacity": 100,
           "groupIds": [
             "zTKc-ICJB9oLDxOdv0GMk",
-            "n2vjB3mb75gHmHk5XVNW"
+            "gbw32OUXw9yX_7QYhaoX"
           ],
           "frameId": null,
           "roundness": null,
@@ -53208,9 +53208,9 @@
       ]
     },
     {
-      "id": "yb7zcHYxL89C2K4Ercr8",
+      "id": "Fezj6TQ1Wo7OEkmE899w",
       "status": "published",
-      "name": "Kafka 2",
+      "name": "Kafka (outline) | event stream streaming log broker queue messaging pubsub",
       "created": 1795996800000,
       "elements": [
         {
@@ -53230,7 +53230,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53323,7 +53323,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53376,7 +53376,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": {
@@ -53411,7 +53411,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53444,7 +53444,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53477,7 +53477,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53510,7 +53510,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53543,7 +53543,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53576,7 +53576,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53609,7 +53609,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53642,7 +53642,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53675,7 +53675,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53708,7 +53708,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53741,7 +53741,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53774,7 +53774,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53807,7 +53807,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53900,7 +53900,7 @@
           "opacity": 100,
           "groupIds": [
             "QA9qOq5riDgytDIYYhBp_",
-            "QcO_NqAnjB-3xQXZ3Fat"
+            "uql9Uba3VWTTNO3TbofH"
           ],
           "frameId": null,
           "roundness": null,
@@ -53939,9 +53939,9 @@
       ]
     },
     {
-      "id": "ZtQPsIKejhE-HHVS7-kZ",
+      "id": "LEhP7NUjAkHTVwp4Z6oF",
       "status": "published",
-      "name": "RabbitMQ 2",
+      "name": "RabbitMQ (outline) | rabbit amqp mq broker queue messaging",
       "created": 1795996800000,
       "elements": [
         {
@@ -53961,7 +53961,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54054,7 +54054,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54107,7 +54107,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54168,7 +54168,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54261,7 +54261,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54314,7 +54314,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54407,7 +54407,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54460,7 +54460,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": {
@@ -54495,7 +54495,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54528,7 +54528,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54561,7 +54561,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54594,7 +54594,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": {
@@ -54629,7 +54629,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54662,7 +54662,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54695,7 +54695,7 @@
           "opacity": 100,
           "groupIds": [
             "2T8LbHW49xg9jpHSNRMTM",
-            "JSk11v1jJPotir3Rc7SY"
+            "TeIDTy0vwvK4IREC4EvO"
           ],
           "frameId": null,
           "roundness": null,
@@ -54714,9 +54714,9 @@
       ]
     },
     {
-      "id": "ns6_N3zTNg_6HglDzJ90",
+      "id": "MTBfuSsyESNLKUJJFwmI",
       "status": "published",
-      "name": "Amazon SQS 2",
+      "name": "Amazon SQS (outline) | sqs aws queue mq message broker messaging",
       "created": 1795996800000,
       "elements": [
         {
@@ -54736,7 +54736,7 @@
           "opacity": 100,
           "groupIds": [
             "0m3IRWilrh3NxGqAMZ7Z-",
-            "-LlphKo8C5qw35RPmUli"
+            "jdlXq4EQQu4mXXnHA3DZ"
           ],
           "frameId": null,
           "roundness": {
@@ -54771,7 +54771,7 @@
           "opacity": 100,
           "groupIds": [
             "0m3IRWilrh3NxGqAMZ7Z-",
-            "-LlphKo8C5qw35RPmUli"
+            "jdlXq4EQQu4mXXnHA3DZ"
           ],
           "frameId": null,
           "roundness": null,
@@ -54804,7 +54804,7 @@
           "opacity": 100,
           "groupIds": [
             "0m3IRWilrh3NxGqAMZ7Z-",
-            "-LlphKo8C5qw35RPmUli"
+            "jdlXq4EQQu4mXXnHA3DZ"
           ],
           "frameId": null,
           "roundness": null,
@@ -54837,7 +54837,7 @@
           "opacity": 100,
           "groupIds": [
             "0m3IRWilrh3NxGqAMZ7Z-",
-            "-LlphKo8C5qw35RPmUli"
+            "jdlXq4EQQu4mXXnHA3DZ"
           ],
           "frameId": null,
           "roundness": null,
@@ -54870,7 +54870,7 @@
           "opacity": 100,
           "groupIds": [
             "0m3IRWilrh3NxGqAMZ7Z-",
-            "-LlphKo8C5qw35RPmUli"
+            "jdlXq4EQQu4mXXnHA3DZ"
           ],
           "frameId": null,
           "roundness": null,
@@ -54889,9 +54889,9 @@
       ]
     },
     {
-      "id": "WyVLwgioJBraqccr4hBL",
+      "id": "a3FtlZ3qdEb-Zqvb-fFi",
       "status": "published",
-      "name": "MySQL 2",
+      "name": "MySQL (outline) | db database sql rdbms relational mariadb",
       "created": 1795996800000,
       "elements": [
         {
@@ -54911,7 +54911,7 @@
           "opacity": 100,
           "groupIds": [
             "mFvu7gwXKKoEyC2OFqZk3",
-            "1djFasZH28oLB0kl_nHn"
+            "cl83cBeacaqRxH2G5IBU"
           ],
           "frameId": null,
           "roundness": null,
@@ -55052,7 +55052,7 @@
           "opacity": 100,
           "groupIds": [
             "mFvu7gwXKKoEyC2OFqZk3",
-            "1djFasZH28oLB0kl_nHn"
+            "cl83cBeacaqRxH2G5IBU"
           ],
           "frameId": null,
           "roundness": null,
@@ -55085,7 +55085,7 @@
           "opacity": 100,
           "groupIds": [
             "mFvu7gwXKKoEyC2OFqZk3",
-            "1djFasZH28oLB0kl_nHn"
+            "cl83cBeacaqRxH2G5IBU"
           ],
           "frameId": null,
           "roundness": null,
@@ -55116,9 +55116,9 @@
       ]
     },
     {
-      "id": "MWAG8zubgmK-phbJmzWD",
+      "id": "Oo8lazcQNL3agkXPUgvF",
       "status": "published",
-      "name": "MongoDB 2",
+      "name": "MongoDB (outline) | mongo db database nosql document",
       "created": 1795996800000,
       "elements": [
         {
@@ -55138,7 +55138,7 @@
           "opacity": 100,
           "groupIds": [
             "kcT_eOKiJSGw6o_9WoUkH",
-            "TxSTbhBjrw_A3GImr20U"
+            "5LNYigKTndBHJA72wAL-"
           ],
           "frameId": null,
           "roundness": null,
@@ -55279,7 +55279,7 @@
           "opacity": 100,
           "groupIds": [
             "kcT_eOKiJSGw6o_9WoUkH",
-            "TxSTbhBjrw_A3GImr20U"
+            "5LNYigKTndBHJA72wAL-"
           ],
           "frameId": null,
           "roundness": null,
@@ -55312,7 +55312,7 @@
           "opacity": 100,
           "groupIds": [
             "kcT_eOKiJSGw6o_9WoUkH",
-            "TxSTbhBjrw_A3GImr20U"
+            "5LNYigKTndBHJA72wAL-"
           ],
           "frameId": null,
           "roundness": null,
@@ -55343,9 +55343,9 @@
       ]
     },
     {
-      "id": "dMqJ0UalZrjHvJH3yaMC",
+      "id": "pMP1pxWxWKL_4Pvx2z_n",
       "status": "published",
-      "name": "Redis 2",
+      "name": "Redis (outline) | db database cache in-memory key-value kv nosql store",
       "created": 1795996800000,
       "elements": [
         {
@@ -55365,7 +55365,7 @@
           "opacity": 100,
           "groupIds": [
             "ABq25QnoOiNG4ij2o0vb5",
-            "E98X6scWCbU6BeoJhMIW"
+            "-I95s-Hbd9Tw5zxcWaCW"
           ],
           "frameId": null,
           "roundness": null,
@@ -55506,7 +55506,7 @@
           "opacity": 100,
           "groupIds": [
             "ABq25QnoOiNG4ij2o0vb5",
-            "E98X6scWCbU6BeoJhMIW"
+            "-I95s-Hbd9Tw5zxcWaCW"
           ],
           "frameId": null,
           "roundness": null,
@@ -55539,7 +55539,7 @@
           "opacity": 100,
           "groupIds": [
             "ABq25QnoOiNG4ij2o0vb5",
-            "E98X6scWCbU6BeoJhMIW"
+            "-I95s-Hbd9Tw5zxcWaCW"
           ],
           "frameId": null,
           "roundness": null,
@@ -55600,7 +55600,7 @@
     {
       "id": "xQw9pgIjOaDIJ_4rXtqG",
       "status": "published",
-      "name": "Memcached",
+      "name": "Memcached | memcache db cache in-memory key-value kv",
       "created": 1795996800000,
       "elements": [
         {
@@ -55853,9 +55853,9 @@
       ]
     },
     {
-      "id": "ew_ey6XSFncLbpz7zcve",
+      "id": "DJSb9OogsvSB0leLSmxG",
       "status": "published",
-      "name": "Docker 3",
+      "name": "Docker (outline) | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -55875,7 +55875,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -55948,7 +55948,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -55981,7 +55981,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56090,7 +56090,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56123,7 +56123,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56172,7 +56172,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56221,7 +56221,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56270,7 +56270,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56319,7 +56319,7 @@
           "opacity": 100,
           "groupIds": [
             "Y2WklQySNUhGY8Ohssh4C",
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56563,7 +56563,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "ecbaa_jnimLeW_AhiOJ1"
+            "0currPhx8lUveoPGr9gl"
           ],
           "frameId": null,
           "roundness": null,
@@ -56914,9 +56914,9 @@
       ]
     },
     {
-      "id": "5NZtQ9uPALfUw6m3FFAz",
+      "id": "dhxKMGT6pvb2tS5QnczF",
       "status": "published",
-      "name": "Docker 4",
+      "name": "Docker (outline 2) | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -56936,7 +56936,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57009,7 +57009,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57374,7 +57374,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57407,7 +57407,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57516,7 +57516,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57549,7 +57549,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57598,7 +57598,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57631,7 +57631,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57680,7 +57680,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57713,7 +57713,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57762,7 +57762,7 @@
           "opacity": 100,
           "groupIds": [
             "ousYEgrbJZwcZ613_Hr58",
-            "3HVkmx9h3HA6cyTQIl28"
+            "riK6h81Aw-eWUITUm0Qp"
           ],
           "frameId": null,
           "roundness": null,
@@ -57993,9 +57993,9 @@
       ]
     },
     {
-      "id": "ngD8h1zNNLnlagt_rPcc",
+      "id": "ZjYSgTZVLoxi8d2zHxTl",
       "status": "published",
-      "name": "Amazon S3 3",
+      "name": "Amazon S3 (outline) | s3 aws object storage bucket blob file storage cloud",
       "created": 1795996800000,
       "elements": [
         {
@@ -58015,7 +58015,7 @@
           "opacity": 100,
           "groupIds": [
             "hZBy0p1dfoXQWuzRHUW6R",
-            "AS-EPAqfcIbXFocqOyrw"
+            "Xjd_ZfUWnMkrsrHnxL1b"
           ],
           "frameId": null,
           "roundness": null,
@@ -58108,7 +58108,7 @@
           "opacity": 100,
           "groupIds": [
             "hZBy0p1dfoXQWuzRHUW6R",
-            "AS-EPAqfcIbXFocqOyrw"
+            "Xjd_ZfUWnMkrsrHnxL1b"
           ],
           "frameId": null,
           "roundness": null,
@@ -58127,9 +58127,9 @@
       ]
     },
     {
-      "id": "NigMXIGXpqNocSpyl95R",
+      "id": "9zU61Uo2H404_ZLXlRSY",
       "status": "published",
-      "name": "Server 4",
+      "name": "Server (color) | host machine vm instance backend rack node compute",
       "created": 1795996800000,
       "elements": [
         {
@@ -58149,7 +58149,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": {
@@ -58184,7 +58184,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58217,7 +58217,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58266,7 +58266,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58315,7 +58315,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58364,7 +58364,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58413,7 +58413,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": {
@@ -58448,7 +58448,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58481,7 +58481,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58530,7 +58530,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58579,7 +58579,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58628,7 +58628,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58677,7 +58677,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": {
@@ -58712,7 +58712,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58745,7 +58745,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58794,7 +58794,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58843,7 +58843,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58892,7 +58892,7 @@
           "opacity": 100,
           "groupIds": [
             "_UYBQIBUO8PfCPWo_2sZt",
-            "eASnCRCVcK2Yt7v8BJHe"
+            "b_e2OsJTi0x3h90CuG3q"
           ],
           "frameId": null,
           "roundness": null,
@@ -58927,9 +58927,9 @@
       ]
     },
     {
-      "id": "qprCutOkpmMTYJcpsPAP",
+      "id": "-YSMd6wP9WunAYeaC0Qk",
       "status": "published",
-      "name": "Container 3",
+      "name": "Container (color) | docker box image pod runtime",
       "created": 1795996800000,
       "elements": [
         {
@@ -58949,7 +58949,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -58982,7 +58982,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59031,7 +59031,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59080,7 +59080,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59129,7 +59129,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59178,7 +59178,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59227,7 +59227,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59276,7 +59276,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59325,7 +59325,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59374,7 +59374,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59423,7 +59423,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59496,7 +59496,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59861,7 +59861,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59894,7 +59894,7 @@
           "opacity": 100,
           "groupIds": [
             "ocei0RCUTc-obYN0pD4NX",
-            "3zYT7r0uhXTP2DR-U_hr"
+            "-uWWkzfthwH14Uyg4q78"
           ],
           "frameId": null,
           "roundness": null,
@@ -59989,9 +59989,9 @@
       ]
     },
     {
-      "id": "STofj8nFTDRbD2rBqAUE",
+      "id": "R-YT3JCGdkm7YlCI_Ojb",
       "status": "published",
-      "name": "User 2",
+      "name": "User (color) | person actor customer client human account",
       "created": 1795996800000,
       "elements": [
         {
@@ -60011,7 +60011,7 @@
           "opacity": 100,
           "groupIds": [
             "XJUhUjSARiKHlN8QgLg8I",
-            "l9B1AzTm-YeR-g8uIU7Q"
+            "txSgnO7M605GF8tiSsBB"
           ],
           "frameId": null,
           "roundness": null,
@@ -60044,7 +60044,7 @@
           "opacity": 100,
           "groupIds": [
             "XJUhUjSARiKHlN8QgLg8I",
-            "l9B1AzTm-YeR-g8uIU7Q"
+            "txSgnO7M605GF8tiSsBB"
           ],
           "frameId": null,
           "roundness": null,
@@ -60127,9 +60127,9 @@
       ]
     },
     {
-      "id": "oSF2FLXClxM1NPReXU5x",
+      "id": "L9wQlGf161TY-a_peq9v",
       "status": "published",
-      "name": "Database 3",
+      "name": "Database (color) | db sql datastore rdbms relational storage data table",
       "created": 1795996800000,
       "elements": [
         {
@@ -60149,7 +60149,7 @@
           "opacity": 100,
           "groupIds": [
             "yzhYXPAEF9_OsRAkS2sbO",
-            "hW1Orh4lzuk5lrPt_1xv"
+            "t0a5hZf9pMVa0JGy0S6_"
           ],
           "frameId": null,
           "roundness": null,
@@ -60290,7 +60290,7 @@
           "opacity": 100,
           "groupIds": [
             "yzhYXPAEF9_OsRAkS2sbO",
-            "hW1Orh4lzuk5lrPt_1xv"
+            "t0a5hZf9pMVa0JGy0S6_"
           ],
           "frameId": null,
           "roundness": null,
@@ -60323,7 +60323,7 @@
           "opacity": 100,
           "groupIds": [
             "yzhYXPAEF9_OsRAkS2sbO",
-            "hW1Orh4lzuk5lrPt_1xv"
+            "t0a5hZf9pMVa0JGy0S6_"
           ],
           "frameId": null,
           "roundness": null,
@@ -60354,9 +60354,9 @@
       ]
     },
     {
-      "id": "4ozwOF-yI0sG0bhG7Fsc",
+      "id": "t3AFxkd7FbYxlfZ9GM88",
       "status": "published",
-      "name": "Cache 2",
+      "name": "Cache (color) | caching in-memory memory fast lookup redis memcached",
       "created": 1795996800000,
       "elements": [
         {
@@ -60376,7 +60376,7 @@
           "opacity": 100,
           "groupIds": [
             "3WY1n5D61PFw2I8Z-D18P",
-            "m4SuoYZfinCteZjaD2It"
+            "faJFRrUyP8HsQE10IK0k"
           ],
           "frameId": null,
           "roundness": null,
@@ -60517,7 +60517,7 @@
           "opacity": 100,
           "groupIds": [
             "3WY1n5D61PFw2I8Z-D18P",
-            "m4SuoYZfinCteZjaD2It"
+            "faJFRrUyP8HsQE10IK0k"
           ],
           "frameId": null,
           "roundness": null,
@@ -60550,7 +60550,7 @@
           "opacity": 100,
           "groupIds": [
             "3WY1n5D61PFw2I8Z-D18P",
-            "m4SuoYZfinCteZjaD2It"
+            "faJFRrUyP8HsQE10IK0k"
           ],
           "frameId": null,
           "roundness": null,
@@ -60623,7 +60623,7 @@
           "opacity": 100,
           "groupIds": [
             "3WY1n5D61PFw2I8Z-D18P",
-            "m4SuoYZfinCteZjaD2It"
+            "faJFRrUyP8HsQE10IK0k"
           ],
           "frameId": null,
           "roundness": null,
@@ -60654,9 +60654,9 @@
       ]
     },
     {
-      "id": "wmMvD2SYdOntUkv29VP1",
+      "id": "U2NzPLGj6ZWFpWVWbs6r",
       "status": "published",
-      "name": "MongoDB 3",
+      "name": "MongoDB (color) | mongo db database nosql document",
       "created": 1795996800000,
       "elements": [
         {
@@ -60676,7 +60676,7 @@
           "opacity": 100,
           "groupIds": [
             "P2cSXuFbyqPhoX9WBppRb",
-            "lzXm8no-lbAMUT0bwkeO"
+            "zPLeBc7fYFES2VLA4bg7"
           ],
           "frameId": null,
           "roundness": null,
@@ -60977,7 +60977,7 @@
           "opacity": 100,
           "groupIds": [
             "P2cSXuFbyqPhoX9WBppRb",
-            "lzXm8no-lbAMUT0bwkeO"
+            "zPLeBc7fYFES2VLA4bg7"
           ],
           "frameId": null,
           "roundness": null,
@@ -61012,9 +61012,9 @@
       ]
     },
     {
-      "id": "Ep6GARVTJkrkOQd9IvHa",
+      "id": "iQb91s6gxtp6wT8KsHKS",
       "status": "published",
-      "name": "Pub/Sub 3",
+      "name": "Pub/Sub (color) | pubsub publish subscribe topic event messaging broker",
       "created": 1795996800000,
       "elements": [
         {
@@ -61033,7 +61033,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "k9J0xDft0kPlERlGYCJe"
+            "anDE_XDn1LxkQI0d6_eE"
           ],
           "frameId": null,
           "roundness": null,
@@ -61065,7 +61065,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "k9J0xDft0kPlERlGYCJe"
+            "anDE_XDn1LxkQI0d6_eE"
           ],
           "frameId": null,
           "roundness": {
@@ -61143,7 +61143,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "k9J0xDft0kPlERlGYCJe"
+            "anDE_XDn1LxkQI0d6_eE"
           ],
           "frameId": null,
           "roundness": {
@@ -61221,7 +61221,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "k9J0xDft0kPlERlGYCJe"
+            "anDE_XDn1LxkQI0d6_eE"
           ],
           "frameId": null,
           "roundness": {
@@ -61299,7 +61299,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "k9J0xDft0kPlERlGYCJe"
+            "anDE_XDn1LxkQI0d6_eE"
           ],
           "frameId": null,
           "roundness": null,
@@ -61331,7 +61331,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "k9J0xDft0kPlERlGYCJe"
+            "anDE_XDn1LxkQI0d6_eE"
           ],
           "frameId": null,
           "roundness": null,
@@ -61363,7 +61363,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "k9J0xDft0kPlERlGYCJe"
+            "anDE_XDn1LxkQI0d6_eE"
           ],
           "frameId": null,
           "roundness": null,
@@ -61382,9 +61382,9 @@
       ]
     },
     {
-      "id": "0UUpZoJFZT2U9uE-N_Z4",
+      "id": "O3tLEiMz5Nx0H1k_3F9M",
       "status": "published",
-      "name": "Message Queue 4",
+      "name": "Message Queue (color) | mq queue broker messaging async fifo",
       "created": 1795996800000,
       "elements": [
         {
@@ -61404,7 +61404,7 @@
           "opacity": 100,
           "groupIds": [
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": {
@@ -61439,7 +61439,7 @@
           "opacity": 100,
           "groupIds": [
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61472,7 +61472,7 @@
           "opacity": 100,
           "groupIds": [
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61506,7 +61506,7 @@
           "groupIds": [
             "kYwYLyQJWNze2tuJECO1l",
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61540,7 +61540,7 @@
           "groupIds": [
             "kYwYLyQJWNze2tuJECO1l",
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61594,7 +61594,7 @@
           "groupIds": [
             "bpC3uggnxWtBIBWR9AUH5",
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61628,7 +61628,7 @@
           "groupIds": [
             "bpC3uggnxWtBIBWR9AUH5",
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61682,7 +61682,7 @@
           "groupIds": [
             "A_K1Ec9liLzUT1bi8UafR",
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61716,7 +61716,7 @@
           "groupIds": [
             "A_K1Ec9liLzUT1bi8UafR",
             "XPMP4cNt2f0F1gQLR0nSj",
-            "_mCHVoLWzkFkRVEGT0N3"
+            "v97J8lQ96XzXBxoZ5Oue"
           ],
           "frameId": null,
           "roundness": null,
@@ -61755,9 +61755,9 @@
       ]
     },
     {
-      "id": "q77QXhUWi5kjukgTtmuI",
+      "id": "MespOywJBwah4QVwk5Ub",
       "status": "published",
-      "name": "Pub/Sub 4",
+      "name": "Pub/Sub (color 2) | pubsub publish subscribe topic event messaging broker",
       "created": 1795996800000,
       "elements": [
         {
@@ -61777,7 +61777,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -61810,7 +61810,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": {
@@ -61845,7 +61845,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -61878,7 +61878,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -61911,7 +61911,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -61944,7 +61944,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -61993,7 +61993,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -62046,7 +62046,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -62095,7 +62095,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -62148,7 +62148,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -62197,7 +62197,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -62250,7 +62250,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -62299,7 +62299,7 @@
           "opacity": 100,
           "groupIds": [
             "2DtNgW79CGBLQIX7aYosv",
-            "r1p6g-ObNKIxM5xkX95C"
+            "kunmAjFxdMdEtHHU9Vm9"
           ],
           "frameId": null,
           "roundness": null,
@@ -62338,9 +62338,9 @@
       ]
     },
     {
-      "id": "RiPwQxFB13Rgbo8bJj9j",
+      "id": "9xe_C-zAHV2jjkLfRmp2",
       "status": "published",
-      "name": "Logs 2",
+      "name": "Logs (color) | logging log file audit observability",
       "created": 1795996800000,
       "elements": [
         {
@@ -62360,7 +62360,7 @@
           "opacity": 100,
           "groupIds": [
             "PyZ-tHF3QkOwdS_07fbF5",
-            "jyln5IvuasHs0tzjEMKA"
+            "DT3n3A50Zo14w70EQO5-"
           ],
           "frameId": null,
           "roundness": null,
@@ -62425,7 +62425,7 @@
           "opacity": 100,
           "groupIds": [
             "PyZ-tHF3QkOwdS_07fbF5",
-            "jyln5IvuasHs0tzjEMKA"
+            "DT3n3A50Zo14w70EQO5-"
           ],
           "frameId": null,
           "roundness": null,
@@ -62482,7 +62482,7 @@
           "opacity": 100,
           "groupIds": [
             "PyZ-tHF3QkOwdS_07fbF5",
-            "jyln5IvuasHs0tzjEMKA"
+            "DT3n3A50Zo14w70EQO5-"
           ],
           "frameId": null,
           "roundness": null,
@@ -62531,7 +62531,7 @@
           "opacity": 100,
           "groupIds": [
             "PyZ-tHF3QkOwdS_07fbF5",
-            "jyln5IvuasHs0tzjEMKA"
+            "DT3n3A50Zo14w70EQO5-"
           ],
           "frameId": null,
           "roundness": null,
@@ -62580,7 +62580,7 @@
           "opacity": 100,
           "groupIds": [
             "PyZ-tHF3QkOwdS_07fbF5",
-            "jyln5IvuasHs0tzjEMKA"
+            "DT3n3A50Zo14w70EQO5-"
           ],
           "frameId": null,
           "roundness": null,
@@ -62629,7 +62629,7 @@
           "opacity": 100,
           "groupIds": [
             "PyZ-tHF3QkOwdS_07fbF5",
-            "jyln5IvuasHs0tzjEMKA"
+            "DT3n3A50Zo14w70EQO5-"
           ],
           "frameId": null,
           "roundness": null,
@@ -62678,7 +62678,7 @@
           "opacity": 100,
           "groupIds": [
             "PyZ-tHF3QkOwdS_07fbF5",
-            "jyln5IvuasHs0tzjEMKA"
+            "DT3n3A50Zo14w70EQO5-"
           ],
           "frameId": null,
           "roundness": null,
@@ -62709,9 +62709,9 @@
       ]
     },
     {
-      "id": "0BAhGV-hhsTYmwC4r-MT",
+      "id": "EQTEhwKaAN7T-ND2cetZ",
       "status": "published",
-      "name": "Docker 5",
+      "name": "Docker (color) | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -62731,7 +62731,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -62976,7 +62976,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63049,7 +63049,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63414,7 +63414,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63447,7 +63447,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63556,7 +63556,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63589,7 +63589,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63638,7 +63638,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63671,7 +63671,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63720,7 +63720,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63753,7 +63753,7 @@
           "opacity": 100,
           "groupIds": [
             "5JJr7Eu4-m-ruxv3M8kqg",
-            "A3T0pYB3aP4DNwW-8LDQ"
+            "xZ7P1vCCeG8z9J8qFPmo"
           ],
           "frameId": null,
           "roundness": null,
@@ -63788,9 +63788,9 @@
       ]
     },
     {
-      "id": "N3Hi6HxXWDVH48pj5Mxg",
+      "id": "-mh6EcIFcSIcN3Z45GNy",
       "status": "published",
-      "name": "Docker 6",
+      "name": "Docker (color 2) | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -63810,7 +63810,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -63883,7 +63883,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -63916,7 +63916,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64025,7 +64025,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64058,7 +64058,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64107,7 +64107,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64156,7 +64156,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64205,7 +64205,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64254,7 +64254,7 @@
           "opacity": 100,
           "groupIds": [
             "fmLFbIMOYvz48t0H5chuN",
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64498,7 +64498,7 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "qEq8_4psa29BY-Dba252"
+            "CL0S5RCwPUZdqhd8ZU8X"
           ],
           "frameId": null,
           "roundness": null,
@@ -64849,9 +64849,9 @@
       ]
     },
     {
-      "id": "vKCATy5hjtXV3GCpBd7n",
+      "id": "9MdrUfQcwODmpkfQ17ay",
       "status": "published",
-      "name": "MySQL 3",
+      "name": "MySQL (color) | db database sql rdbms relational mariadb",
       "created": 1795996800000,
       "elements": [
         {
@@ -64871,7 +64871,7 @@
           "opacity": 100,
           "groupIds": [
             "vdo9WdvclBXjbQ8qLDv3G",
-            "IDWnTQTiHNuXgpXBSBkC"
+            "0GV6sxxhzQUnCuD-KVbx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65012,7 +65012,7 @@
           "opacity": 100,
           "groupIds": [
             "vdo9WdvclBXjbQ8qLDv3G",
-            "IDWnTQTiHNuXgpXBSBkC"
+            "0GV6sxxhzQUnCuD-KVbx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65045,7 +65045,7 @@
           "opacity": 100,
           "groupIds": [
             "vdo9WdvclBXjbQ8qLDv3G",
-            "IDWnTQTiHNuXgpXBSBkC"
+            "0GV6sxxhzQUnCuD-KVbx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65090,7 +65090,7 @@
           "opacity": 100,
           "groupIds": [
             "vdo9WdvclBXjbQ8qLDv3G",
-            "IDWnTQTiHNuXgpXBSBkC"
+            "0GV6sxxhzQUnCuD-KVbx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65121,9 +65121,9 @@
       ]
     },
     {
-      "id": "eFSf_uRnDxKYWhEvw8f_",
+      "id": "BG_DvoUPvA0UUJ4hzcav",
       "status": "published",
-      "name": "MongoDB 4",
+      "name": "MongoDB (color 2) | mongo db database nosql document",
       "created": 1795996800000,
       "elements": [
         {
@@ -65143,7 +65143,7 @@
           "opacity": 100,
           "groupIds": [
             "UqRoLAB99JnSPkDbBIz1h",
-            "3OFDzGhl3jgBR89uRoWZ"
+            "iIijOzD-psiSh5XgkhbI"
           ],
           "frameId": null,
           "roundness": null,
@@ -65284,7 +65284,7 @@
           "opacity": 100,
           "groupIds": [
             "UqRoLAB99JnSPkDbBIz1h",
-            "3OFDzGhl3jgBR89uRoWZ"
+            "iIijOzD-psiSh5XgkhbI"
           ],
           "frameId": null,
           "roundness": null,
@@ -65317,7 +65317,7 @@
           "opacity": 100,
           "groupIds": [
             "UqRoLAB99JnSPkDbBIz1h",
-            "3OFDzGhl3jgBR89uRoWZ"
+            "iIijOzD-psiSh5XgkhbI"
           ],
           "frameId": null,
           "roundness": null,
@@ -65362,7 +65362,7 @@
           "opacity": 100,
           "groupIds": [
             "UqRoLAB99JnSPkDbBIz1h",
-            "3OFDzGhl3jgBR89uRoWZ"
+            "iIijOzD-psiSh5XgkhbI"
           ],
           "frameId": null,
           "roundness": null,
@@ -65393,9 +65393,9 @@
       ]
     },
     {
-      "id": "rYxr2TkHsOfozM8LlVQX",
+      "id": "I3UxiFv0cQG_nftiu2mt",
       "status": "published",
-      "name": "Redis 3",
+      "name": "Redis (color) | db database cache in-memory key-value kv nosql store",
       "created": 1795996800000,
       "elements": [
         {
@@ -65415,7 +65415,7 @@
           "opacity": 100,
           "groupIds": [
             "ElEUaXVqs7Q3Lag8rECF0",
-            "lWWIuHooyTVh7tvA0I90"
+            "rDzKuw5-N2FnVUaiNRc4"
           ],
           "frameId": null,
           "roundness": null,
@@ -65556,7 +65556,7 @@
           "opacity": 100,
           "groupIds": [
             "ElEUaXVqs7Q3Lag8rECF0",
-            "lWWIuHooyTVh7tvA0I90"
+            "rDzKuw5-N2FnVUaiNRc4"
           ],
           "frameId": null,
           "roundness": null,
@@ -65589,7 +65589,7 @@
           "opacity": 100,
           "groupIds": [
             "ElEUaXVqs7Q3Lag8rECF0",
-            "lWWIuHooyTVh7tvA0I90"
+            "rDzKuw5-N2FnVUaiNRc4"
           ],
           "frameId": null,
           "roundness": null,
@@ -65662,7 +65662,7 @@
           "opacity": 100,
           "groupIds": [
             "ElEUaXVqs7Q3Lag8rECF0",
-            "lWWIuHooyTVh7tvA0I90"
+            "rDzKuw5-N2FnVUaiNRc4"
           ],
           "frameId": null,
           "roundness": null,
@@ -65693,9 +65693,9 @@
       ]
     },
     {
-      "id": "g0_8xu3fav1F7iK7ZXH_",
+      "id": "bByNT2x2bpas7dHxTjJG",
       "status": "published",
-      "name": "Memcached 2",
+      "name": "Memcached (color) | memcache db cache in-memory key-value kv",
       "created": 1795996800000,
       "elements": [
         {
@@ -65715,7 +65715,7 @@
           "opacity": 100,
           "groupIds": [
             "FmZp1qOFXcdP-hebnS9pe",
-            "kdVq-iTouEsQ69ZonEWR"
+            "I7fTx2Qay0bEg1L00nlx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65856,7 +65856,7 @@
           "opacity": 100,
           "groupIds": [
             "FmZp1qOFXcdP-hebnS9pe",
-            "kdVq-iTouEsQ69ZonEWR"
+            "I7fTx2Qay0bEg1L00nlx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65889,7 +65889,7 @@
           "opacity": 100,
           "groupIds": [
             "FmZp1qOFXcdP-hebnS9pe",
-            "kdVq-iTouEsQ69ZonEWR"
+            "I7fTx2Qay0bEg1L00nlx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65962,7 +65962,7 @@
           "opacity": 100,
           "groupIds": [
             "FmZp1qOFXcdP-hebnS9pe",
-            "kdVq-iTouEsQ69ZonEWR"
+            "I7fTx2Qay0bEg1L00nlx"
           ],
           "frameId": null,
           "roundness": null,
@@ -65993,9 +65993,9 @@
       ]
     },
     {
-      "id": "GBCYB4K329FiIQ-iiqBI",
+      "id": "AjWicjSRN6B1DUwstKWw",
       "status": "published",
-      "name": "Amazon S3 4",
+      "name": "Amazon S3 (color) | s3 aws object storage bucket blob file storage cloud",
       "created": 1795996800000,
       "elements": [
         {
@@ -66015,7 +66015,7 @@
           "opacity": 100,
           "groupIds": [
             "t2ja6zZ82AO1W_8vLoagV",
-            "bxRm2KT7sAkxrDzbl6Ms"
+            "hFXOisKX9cSC-nqkzNRZ"
           ],
           "frameId": null,
           "roundness": null,
@@ -66076,7 +66076,7 @@
           "opacity": 100,
           "groupIds": [
             "t2ja6zZ82AO1W_8vLoagV",
-            "bxRm2KT7sAkxrDzbl6Ms"
+            "hFXOisKX9cSC-nqkzNRZ"
           ],
           "frameId": null,
           "roundness": null,
@@ -66109,7 +66109,7 @@
           "opacity": 100,
           "groupIds": [
             "t2ja6zZ82AO1W_8vLoagV",
-            "bxRm2KT7sAkxrDzbl6Ms"
+            "hFXOisKX9cSC-nqkzNRZ"
           ],
           "frameId": null,
           "roundness": null,
@@ -66128,9 +66128,9 @@
       ]
     },
     {
-      "id": "vAjb4mc8yafGMKhD1xng",
+      "id": "EbTmxp2lMD8CybBC3IQC",
       "status": "published",
-      "name": "Docker 7",
+      "name": "Docker (color 3) | container image whale containerization",
       "created": 1795996800000,
       "elements": [
         {
@@ -66150,7 +66150,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66223,7 +66223,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66588,7 +66588,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66621,7 +66621,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66654,7 +66654,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66687,7 +66687,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66720,7 +66720,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66753,7 +66753,7 @@
           "opacity": 100,
           "groupIds": [
             "yby0ejM-42mwGlW0GPJJ-",
-            "pEYGHHFCZuWo1mDcLYQP"
+            "cxu7YuZNEXUDvXYrJBw5"
           ],
           "frameId": null,
           "roundness": null,
@@ -66772,9 +66772,9 @@
       ]
     },
     {
-      "id": "K3X_iVfx-OJtvZmQAJop",
+      "id": "pLNN-dWFo6KQtVQ62JXh",
       "status": "published",
-      "name": "Redis 4",
+      "name": "Redis (color 2) | db database cache in-memory key-value kv nosql store",
       "created": 1795996800000,
       "elements": [
         {
@@ -66794,7 +66794,7 @@
           "opacity": 100,
           "groupIds": [
             "-Qaf5rf2xZp-NSaHZz69j",
-            "i5lYgwWD9zWRhkA7pSKw"
+            "IS1KSrK24dfIkexwaQ4m"
           ],
           "frameId": null,
           "roundness": null,
@@ -66855,7 +66855,7 @@
           "opacity": 100,
           "groupIds": [
             "-Qaf5rf2xZp-NSaHZz69j",
-            "i5lYgwWD9zWRhkA7pSKw"
+            "IS1KSrK24dfIkexwaQ4m"
           ],
           "frameId": null,
           "roundness": null,
@@ -66916,7 +66916,7 @@
           "opacity": 100,
           "groupIds": [
             "-Qaf5rf2xZp-NSaHZz69j",
-            "i5lYgwWD9zWRhkA7pSKw"
+            "IS1KSrK24dfIkexwaQ4m"
           ],
           "frameId": null,
           "roundness": null,
@@ -66977,7 +66977,7 @@
           "opacity": 100,
           "groupIds": [
             "-Qaf5rf2xZp-NSaHZz69j",
-            "i5lYgwWD9zWRhkA7pSKw"
+            "IS1KSrK24dfIkexwaQ4m"
           ],
           "frameId": null,
           "roundness": null,
@@ -67026,11 +67026,11 @@
     {
       "id": "KN0UiyfyZ_mssKENJJnk",
       "status": "published",
-      "name": "Worker",
+      "name": "Worker | job background task consumer processor async",
       "created": 1795996800000,
       "elements": [
         {
-          "id": "-SvwGIwLxnN2F1hYoxAJn",
+          "id": "f1EJLGrbTz8enO0H4oWa8",
           "type": "line",
           "x": 95.27,
           "y": 47.27,
@@ -67045,17 +67045,17 @@
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "3oGtx1pfaFloVDAiBn-6G",
+            "N4902DbxMxci8ZiW0-FVW",
             "q4xdk-sY6rFIRelnx1kD"
           ],
           "frameId": null,
           "roundness": null,
-          "seed": 1554498633,
-          "version": 205,
-          "versionNonce": 980848713,
+          "seed": 1428679049,
+          "version": 329,
+          "versionNonce": 1381900039,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148917254,
+          "updated": 1796150833502,
           "link": null,
           "locked": false,
           "index": "a0",
@@ -67215,11 +67215,11 @@
           "startArrowhead": null,
           "endArrowhead": null,
           "polygon": true,
-          "created": 1796148656345,
+          "created": 1796150823672,
           "hasTextLink": false
         },
         {
-          "id": "Yc9oimzVDBZK4N2vCJP61",
+          "id": "PnRV-5Sd1o2eq404P3lll",
           "type": "ellipse",
           "x": 32.27,
           "y": 32.27,
@@ -67227,81 +67227,36 @@
           "height": 30,
           "angle": 0,
           "strokeColor": "#1e1e1e",
-          "backgroundColor": "#1e1e1e",
+          "backgroundColor": "#ffffff",
           "fillStyle": "solid",
           "strokeWidth": 2,
           "strokeStyle": "solid",
           "roughness": 0,
           "opacity": 100,
           "groupIds": [
-            "3oGtx1pfaFloVDAiBn-6G",
+            "N4902DbxMxci8ZiW0-FVW",
             "q4xdk-sY6rFIRelnx1kD"
           ],
           "frameId": null,
           "roundness": null,
-          "seed": 362435369,
-          "version": 204,
-          "versionNonce": 1739562793,
+          "seed": 1835257961,
+          "version": 328,
+          "versionNonce": 192063015,
           "isDeleted": false,
           "boundElements": [],
-          "updated": 1796148917254,
+          "updated": 1796150833502,
           "link": null,
           "locked": false,
           "index": "a1",
-          "created": 1796148656345,
+          "created": 1796150823672,
           "hasTextLink": false
-        },
-        {
-          "id": "P3CXuP0H",
-          "type": "text",
-          "x": 15.7,
-          "y": 105.27,
-          "width": 63.87994384765625,
-          "height": 25,
-          "angle": 0,
-          "strokeColor": "#1e1e1e",
-          "backgroundColor": "transparent",
-          "fillStyle": "solid",
-          "strokeWidth": 2,
-          "strokeStyle": "solid",
-          "roughness": 0,
-          "opacity": 100,
-          "groupIds": [
-            "3oGtx1pfaFloVDAiBn-6G",
-            "q4xdk-sY6rFIRelnx1kD"
-          ],
-          "frameId": null,
-          "roundness": null,
-          "seed": 1930954249,
-          "version": 204,
-          "versionNonce": 1822675465,
-          "isDeleted": false,
-          "boundElements": [],
-          "updated": 1796148917254,
-          "link": null,
-          "locked": false,
-          "index": "a2",
-          "text": "Worker",
-          "originalText": "Worker",
-          "fontSize": 20,
-          "fontFamily": 1,
-          "textAlign": "center",
-          "verticalAlign": "top",
-          "containerId": null,
-          "autoResize": true,
-          "lineHeight": 1.25,
-          "created": 1796148656345,
-          "hasTextLink": false,
-          "rawText": "Worker",
-          "labelPosition": null,
-          "baseFontSize": null
         }
       ]
     },
     {
-      "id": "UxHUV09TAp6sIR96Zaoh",
+      "id": "vzz62Rh7XXQ5d3H8X01z",
       "status": "published",
-      "name": "Nginx 2",
+      "name": "Nginx (color) | web server reverse proxy proxy http lb",
       "created": 1795996800000,
       "elements": [
         {
@@ -67321,7 +67276,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67354,7 +67309,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67403,7 +67358,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67436,7 +67391,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67529,7 +67484,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67582,7 +67537,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67675,7 +67630,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67728,7 +67683,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67821,7 +67776,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67874,7 +67829,7 @@
           "opacity": 100,
           "groupIds": [
             "LxNYnxYWUQViCQIRBplus",
-            "DXKySEpKppP4d2IZtF-L"
+            "1HMPvCN0m7FWaG_BTYNT"
           ],
           "frameId": null,
           "roundness": null,
@@ -67905,9 +67860,9 @@
       ]
     },
     {
-      "id": "fA_YkrBYO0me-HKprTfu",
+      "id": "E2PsUq9t-ET67KXyhJmx",
       "status": "published",
-      "name": "Load Balancer 2",
+      "name": "Load Balancer (color) | lb balancer proxy traffic distribute haproxy",
       "created": 1795996800000,
       "elements": [
         {
@@ -67927,7 +67882,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -67960,7 +67915,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68009,7 +67964,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68042,7 +67997,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68135,7 +68090,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68188,7 +68143,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68281,7 +68236,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68334,7 +68289,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68427,7 +68382,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,
@@ -68480,7 +68435,7 @@
           "opacity": 100,
           "groupIds": [
             "i1ZDoHlHg9vIuDO0u6DEn",
-            "zNX2kJKM-RFaZcAbZOPA"
+            "gVfCZXSeT0JFwx0qMma3"
           ],
           "frameId": null,
           "roundness": null,

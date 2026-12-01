@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { KEYWORDS, baseName } from './keywords.mjs';
 
 export const OUT = fileURLToPath(new URL('../dist/system-design.excalidrawlib', import.meta.url));
 // Hand-drawn icons: icons/<Name>.excalidraw replaces the generated icon with that name, or adds a new one.
@@ -489,7 +490,7 @@ const regroup = (name, elements) => {
 export function build() {
   // With a board, the library is exactly the board's frames; the code-drawn ICONS below are only the fallback.
   const fromBoard = boardIcons();
-  if (fromBoard.length) return { type: 'excalidrawlib', version: 2, source: 'https://excalidraw.com', libraryItems: fromBoard.map(({ name, elements }) => item(name, regroup(name, elements))) };
+  if (fromBoard.length) return { type: 'excalidrawlib', version: 2, source: 'https://excalidraw.com', libraryItems: fromBoard.map(({ name, elements }) => item(name, regroup(name, elements), searchName(name))) };
   const libraryItems = ICONS.map(([category, name, draw, { label = true } = {}]) => {
     const { d, elements } = makeDrawer(name, PALETTE[category]);
     draw(d);
@@ -513,7 +514,9 @@ export function build() {
   return { type: 'excalidrawlib', version: 2, source: 'https://excalidraw.com', libraryItems };
 }
 
-const item = (name, elements) => ({ id: makeId(`${name}/item`), status: 'published', name, created: CREATED, elements });
+// The id is hashed from the plain name so it stays stable; `label` is the searchable name (see keywords.mjs).
+const item = (name, elements, label = name) => ({ id: makeId(`${name}/item`), status: 'published', name: label, created: CREATED, elements });
+const searchName = (name) => (KEYWORDS[baseName(name)] ? `${name} | ${KEYWORDS[baseName(name)]}` : name);
 // Matches "Pub-Sub.excalidraw" to "Pub/Sub", since "/" can't be in a file name.
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 

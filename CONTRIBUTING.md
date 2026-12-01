@@ -12,10 +12,11 @@ Every icon lives on one Excalidraw board, [`logos-mono.excalidraw.md`](logos-mon
 
 1. Open `logos-mono.excalidraw.md`.
 2. To change an icon, edit the shapes inside its frame. To add one, create a frame, name it, and draw inside it.
-3. Run `npm run build`, then `npm run validate`.
-4. Run `npm run preview` to refresh `docs/preview.svg`.
-5. Import `dist/system-design.excalidrawlib` into Excalidraw and check how the icon looks (remove the old items from the Library panel first, since Excalidraw keeps its own copy).
-6. Commit the board, `dist/` and `docs/preview.svg` together.
+3. For a new icon, add a line for its name to `scripts/keywords.mjs` (e.g. `'postgresql': 'postgres pg db sql ...'`). Excalidraw's library search only matches the item name, so the build appends these words to the name and `validate` fails for an icon without them.
+4. Run `npm run build`, then `npm run validate`.
+5. Run `npm run preview` to refresh `docs/preview.svg`.
+6. Import `dist/system-design.excalidrawlib` into Excalidraw and check how the icon looks (remove the old items from the Library panel first, since Excalidraw keeps its own copy).
+7. Commit the board, `dist/` and `docs/preview.svg` together.
 
 ## Rules the build relies on
 

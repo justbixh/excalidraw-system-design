@@ -31,6 +31,8 @@ No linter and no other tests: `validate` is the whole check. After any change to
 
 The output is deterministic: element ids come from the board file, item and group ids are hashes of the name, and `CREATED` is a fixed timestamp. `validate.mjs` imports `build()` and `serialize()` and compares the result byte-for-byte with `dist`, so a hand edit to `dist` always fails validation.
 
+**Search keywords.** Excalidraw's library search matches only the item name, so `build()` appends the words from `scripts/keywords.mjs` to each name (`PostgreSQL | postgres pg db sql ...`). Keys are the frame name in lower case without a `(style)` suffix or trailing number. Item ids still hash the plain name, and `validate` fails for an icon with no keywords.
+
 ## Design rules (enforced or intentional)
 
 - Only basic Excalidraw shapes and text: rectangles, ellipses, diamonds, lines, arrows, text. No images, frames inside icons, or links. The validator enforces the allowed types.

@@ -32,7 +32,7 @@ const tiles = items.map(({ name, elements }, i) => {
   const x = MARGIN + (i % COLS) * CELL, y = HEAD + Math.floor(i / COLS) * CELL;
   const [x0, y0, x1, y1] = bounds(bare(elements)), w = x1 - x0, h = y1 - y0, s = Math.min(ICON / w, ICON / h, 1.3);
   const tx = x + TILE / 2 - ((x0 + x1) / 2) * s, ty = y + 14 + ICON / 2 - ((y0 + y1) / 2) * s;
-  return `<rect x="${x}" y="${y}" width="${TILE}" height="${TILE}" rx="16" fill="#f5f5f7"/><g transform="translate(${tx} ${ty}) scale(${s})">${bare(elements).map(shape).join('')}</g><text x="${x + TILE / 2}" y="${y + TILE - 14}" font-size="13" text-anchor="middle" fill="#6b6b76" font-family="Helvetica, Arial, sans-serif">${esc(name)}</text>`;
+  return `<rect x="${x}" y="${y}" width="${TILE}" height="${TILE}" rx="16" fill="#f5f5f7"/><g transform="translate(${tx} ${ty}) scale(${s})">${bare(elements).map(shape).join('')}</g><text x="${x + TILE / 2}" y="${y + TILE - 14}" font-size="13" text-anchor="middle" fill="#6b6b76" font-family="Helvetica, Arial, sans-serif">${esc(name.split(' | ')[0])}</text>`;
 });
 writeFileSync(OUT, `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="#ffffff"/><text x="${MARGIN}" y="68" font-size="34" font-weight="700" fill="#1e1e1e" font-family="Helvetica, Arial, sans-serif">Excalidraw System Design</text><text x="${MARGIN}" y="98" font-size="16" fill="#6b6b76" font-family="Helvetica, Arial, sans-serif">${items.length} icons for backend architecture diagrams</text>${tiles.join('')}</svg>\n`);
 console.log(`Wrote ${OUT} (${items.length} icons)`);
